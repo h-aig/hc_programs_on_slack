@@ -22,7 +22,12 @@
 # TODO properly handle exceptions in final json file rather than grouping all l.replace with no fallback
 # TODO there are many reasons this will not currently run on another vm-- env vars, the integrated git push.. this code is very bad
 # TODO current stardance image is a placeholder
+# TODO commit and push at the end
+# TODO convert end date to notion-style: ends in 3 weeks, 3 days etc
+# TODO add auto git add . -> git commit -am "automated git commit to update events" -> git push
+# TODO move to vm
 import os
+import subprocess
 import re
 import json
 import urllib.request
@@ -110,7 +115,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
         finally:
             print(f"{item['slug']} ({stati[numbers]}) resource download, completed!")
     
-        if numbers == 1: # TODO this is embarrassingly inefficient
+        if numbers == 1: # TODO this is embarrassingly inefficient, especially the try/l.replace
             with open("blocks.json", "a") as f:
                 l = '''{
                 "type": "card",
@@ -163,7 +168,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                 try:
                     l = l.replace("EVENT", item["slug"])
                     l = l.replace("END_DATE", item["endDate"])
-                    l = l.replace("IMAGE_URL", "https://files.catbox.moe/how48l.webp") 
+                    l = l.replace("IMAGE_URL", f"{os.getenv("IMAGES_FOLDER_ROOT")}{item['slug']}/{item['slug']}_tile.webp") # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
                     l = l.replace("DESCRIPTION", item["description"].replace("\n", "\\n"))
                     l = l.replace("SLACK_URL", item["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
@@ -198,8 +203,7 @@ view = {
     "blocks": blocks
 }
 
-
-
+subprocess.run(["tailscale", "funnel", "~/things/hc_programs_on_slack/ongoing/"])
 
 # initializes your app with your bot token and socket mode handler
 app = App(token=os.getenv("SLACK_BOT_TOKEN"))

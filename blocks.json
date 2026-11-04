@@ -1,5 +1,52 @@
 [{
                 "type": "card",
+                "block_id": "player-two",
+                "title": {
+                "type": "mrkdwn",
+                "text": "player-two",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2026-11-13",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/player-two/player-two_tile.webp",
+                "alt_text": "player-two logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Teach a model to play, get video games to play with your friends!\n\n",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/player-two"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "1",
+                "url": "https://playertwo.hackclub.com/?ref=programs-page"
+                }
+                ]
+                },
+{
+                "type": "card",
                 "block_id": "chipper",
                 "title": {
                 "type": "mrkdwn",
@@ -13,7 +60,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/chipper/chipper_tile.webp",
                 "alt_text": "chipper logo"
                 },
                 "body": {
@@ -40,32 +87,32 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "1",
+                "action_id": "2",
                 "url": "https://chipper.hackclub.com"
                 }
                 ]
                 },
 {
                 "type": "card",
-                "block_id": "save-point",
+                "block_id": "torque",
                 "title": {
                 "type": "mrkdwn",
-                "text": "save-point",
+                "text": "torque",
                 "verbatim": false
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-02",
+                "text": "Ends 2026-12-30",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "save-point logo"
+                "image_url": "https://xps.tail8d9759.ts.net/torque/torque_tile.webp",
+                "alt_text": "torque logo"
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "Finish that game you started!",
+                "text": "Make a project with motors, get it funded! Earn prizes in the shop like pinecils, hotplates, and more.",
                 "verbatim": false
                 },
                 "actions": [
@@ -77,7 +124,7 @@
                 "emoji": false
                 },
                 "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/SavePoint"
+                "url": "https://hackclub.slack.com/channels/torque"
                 },
                 {
                 "type": "button",
@@ -87,8 +134,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "2",
-                "url": "https://savepoint.hackclub.com/?utm_source=hackclub.com&utm_medium=programs&utm_campaign=launch"
+                "action_id": "3",
+                "url": "https://torque.hackclub.com"
                 }
                 ]
                 },
@@ -107,7 +154,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/trmnt/trmnt_tile.webp",
                 "alt_text": "trmnt logo"
                 },
                 "body": {
@@ -134,7 +181,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "3",
+                "action_id": "4",
                 "url": "https://trmnt.hackclub.com"
                 }
                 ]
@@ -154,7 +201,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/contd/contd_tile.webp",
                 "alt_text": "contd logo"
                 },
                 "body": {
@@ -181,7 +228,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "4",
+                "action_id": "5",
                 "url": "https://contd.hackclub.com"
                 }
                 ]
@@ -201,7 +248,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/texel/texel_tile.webp",
                 "alt_text": "texel logo"
                 },
                 "body": {
@@ -228,7 +275,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "5",
+                "action_id": "6",
                 "url": "https://texel.hackclub.com/"
                 }
                 ]
@@ -243,12 +290,12 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-04-10",
+                "text": "Ends 2026-12-14",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/fallen/fallen_tile.webp",
                 "alt_text": "fallen logo"
                 },
                 "body": {
@@ -275,7 +322,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "6",
+                "action_id": "7",
                 "url": "https://fallen.hackclub.com"
                 }
                 ]
@@ -295,7 +342,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/8-pin-grant/8-pin-grant_tile.webp",
                 "alt_text": "8-pin-grant logo"
                 },
                 "body": {
@@ -322,55 +369,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "7",
-                "url": "https://8-pin-grant.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "frame",
-                "title": {
-                "type": "mrkdwn",
-                "text": "frame",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-10-31",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "frame logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "build anything, track your hours, and we print your project as a real polaroid.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/frame"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
                 "action_id": "8",
-                "url": "https://frame.hackclub.com"
+                "url": "https://8-pin-grant.hackclub.com/"
                 }
                 ]
                 },
@@ -389,7 +389,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/grandma/grandma_tile.webp",
                 "alt_text": "grandma logo"
                 },
                 "body": {
@@ -423,53 +423,6 @@
                 },
 {
                 "type": "card",
-                "block_id": "dyad",
-                "title": {
-                "type": "mrkdwn",
-                "text": "dyad",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-01",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "dyad logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Build a project with a friend, get a game to play together!\n",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/dyad"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "10",
-                "url": "https://dyad.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
                 "block_id": "cubed",
                 "title": {
                 "type": "mrkdwn",
@@ -483,7 +436,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/cubed/cubed_tile.webp",
                 "alt_text": "cubed logo"
                 },
                 "body": {
@@ -510,7 +463,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "11",
+                "action_id": "10",
                 "url": "https://cubed.hackclub.com/"
                 }
                 ]
@@ -530,7 +483,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/embassy/embassy_tile.webp",
                 "alt_text": "embassy logo"
                 },
                 "body": {
@@ -557,7 +510,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "12",
+                "action_id": "11",
                 "url": "https://embassy.hackclub.com"
                 }
                 ]
@@ -577,7 +530,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/mipmap/mipmap_tile.webp",
                 "alt_text": "mipmap logo"
                 },
                 "body": {
@@ -604,7 +557,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "13",
+                "action_id": "12",
                 "url": "https://mipmap.hackclub.com"
                 }
                 ]
@@ -624,7 +577,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/snek/snek_tile.webp",
                 "alt_text": "snek logo"
                 },
                 "body": {
@@ -651,7 +604,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "15",
+                "action_id": "14",
                 "url": "https://snek.hackclub.com"
                 }
                 ]
@@ -666,12 +619,12 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-01",
+                "text": "Ends 2026-11-14",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/paper-clip/paper-clip_tile.webp",
                 "alt_text": "paper-clip logo"
                 },
                 "body": {
@@ -698,7 +651,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "16",
+                "action_id": "15",
                 "url": "https://paperclip.hackclub.com/"
                 }
                 ]
@@ -718,7 +671,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/half-life/half-life_tile.webp",
                 "alt_text": "half-life logo"
                 },
                 "body": {
@@ -745,7 +698,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "17",
+                "action_id": "16",
                 "url": "https://halflife.hackclub.com"
                 }
                 ]
@@ -765,7 +718,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/hacktank/hacktank_tile.webp",
                 "alt_text": "hacktank logo"
                 },
                 "body": {
@@ -792,7 +745,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "18",
+                "action_id": "17",
                 "url": "https://hacktank.hackclub.com?ref=programs"
                 }
                 ]
@@ -812,7 +765,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/goship/goship_tile.webp",
                 "alt_text": "goship logo"
                 },
                 "body": {
@@ -839,55 +792,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "19",
+                "action_id": "18",
                 "url": "https://goship.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "scare",
-                "title": {
-                "type": "mrkdwn",
-                "text": "scare",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-10-31",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "scare logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Make a horror game, get free video games, candy, hardware, and more! Due on Halloween... 🎃",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/scare"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "20",
-                "url": "https://scare.hackclub.com"
                 }
                 ]
                 },
@@ -906,7 +812,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/fabricate/fabricate_tile.webp",
                 "alt_text": "fabricate logo"
                 },
                 "body": {
@@ -933,55 +839,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "21",
+                "action_id": "19",
                 "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "storyboard-v3",
-                "title": {
-                "type": "mrkdwn",
-                "text": "storyboard-v3",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-10-31",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "storyboard-v3 logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Storyboardtober is here! Work on a visual novel every day. Get stickers & more prizes ★.+*",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/storyboard"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "22",
-                "url": "https://storyboard.hackclub.com"
                 }
                 ]
                 },
@@ -1000,7 +859,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/asic/asic_tile.webp",
                 "alt_text": "asic logo"
                 },
                 "body": {
@@ -1027,7 +886,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "23",
+                "action_id": "20",
                 "url": "https://asic.hackclub.com/"
                 }
                 ]
@@ -1047,7 +906,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/terra/terra_tile.webp",
                 "alt_text": "terra logo"
                 },
                 "body": {
@@ -1074,7 +933,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "24",
+                "action_id": "21",
                 "url": "https://terra.hackclub.com"
                 }
                 ]
@@ -1094,7 +953,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/genesis-reborn/genesis-reborn_tile.webp",
                 "alt_text": "genesis-reborn logo"
                 },
                 "body": {
@@ -1121,7 +980,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "25",
+                "action_id": "22",
                 "url": "https://genesis.hackclub.com"
                 }
                 ]
@@ -1141,7 +1000,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/atlantis/atlantis_tile.webp",
                 "alt_text": "atlantis logo"
                 },
                 "body": {
@@ -1168,7 +1027,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "27",
+                "action_id": "24",
                 "url": "https://atlantis.hackclub.com"
                 }
                 ]
@@ -1188,7 +1047,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/expedition/expedition_tile.webp",
                 "alt_text": "expedition logo"
                 },
                 "body": {
@@ -1215,7 +1074,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "28",
+                "action_id": "25",
                 "url": "https://expedition.hackclub.com"
                 }
                 ]
@@ -1230,12 +1089,12 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-01",
+                "text": "Ends 2026-11-05",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/orpheusathon/orpheusathon_tile.webp",
                 "alt_text": "orpheusathon logo"
                 },
                 "body": {
@@ -1262,7 +1121,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "30",
+                "action_id": "27",
                 "url": "https://stern.hackclub.com/orpehusathon/welcome"
                 }
                 ]
@@ -1282,7 +1141,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/snowglobe/snowglobe_tile.webp",
                 "alt_text": "snowglobe logo"
                 },
                 "body": {
@@ -1309,7 +1168,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "31",
+                "action_id": "28",
                 "url": "https://snowglobe.hackclub.com/"
                 }
                 ]
@@ -1329,7 +1188,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/hackrail/hackrail_tile.webp",
                 "alt_text": "hackrail logo"
                 },
                 "body": {
@@ -1356,7 +1215,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "32",
+                "action_id": "29",
                 "url": "https://rail.hackclub.com"
                 }
                 ]
@@ -1376,7 +1235,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/thirdspace/thirdspace_tile.webp",
                 "alt_text": "thirdspace logo"
                 },
                 "body": {
@@ -1403,7 +1262,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "33",
+                "action_id": "30",
                 "url": "https://thirdspace.hackclub.com"
                 }
                 ]
@@ -1423,12 +1282,12 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/haven/haven_tile.webp",
                 "alt_text": "haven logo"
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "A worldwide game jam happening in 250+ cities on\nNovember 14th & 15th. Find an event in your city!",
+                "text": "A worldwide game jam happening in 250+ cities on\nNovember 14th & 15th. Learn to make games from scratch - no experience needed. Find an event in your city!",
                 "verbatim": false
                 },
                 "actions": [
@@ -1450,7 +1309,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "34",
+                "action_id": "31",
                 "url": "https://haven.hackclub.com"
                 }
                 ]
@@ -1470,7 +1329,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/pixl/pixl_tile.webp",
                 "alt_text": "pixl logo"
                 },
                 "body": {
@@ -1497,7 +1356,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "36",
+                "action_id": "33",
                 "url": "https://pixl.hackclub.com/"
                 }
                 ]
@@ -1512,12 +1371,12 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-30",
+                "text": "Ends 2027-01-01",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/forge/forge_tile.webp",
                 "alt_text": "forge logo"
                 },
                 "body": {
@@ -1544,7 +1403,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "37",
+                "action_id": "34",
                 "url": "https://forge.hackclub.com"
                 }
                 ]
@@ -1564,7 +1423,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/coral/coral_tile.webp",
                 "alt_text": "coral logo"
                 },
                 "body": {
@@ -1591,7 +1450,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "38",
+                "action_id": "35",
                 "url": "https://coral.hackclub.com?ref=programs"
                 }
                 ]
@@ -1611,7 +1470,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/phantom/phantom_tile.webp",
                 "alt_text": "phantom logo"
                 },
                 "body": {
@@ -1638,7 +1497,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "39",
+                "action_id": "36",
                 "url": "https://phantom.hackclub.com"
                 }
                 ]
@@ -1658,7 +1517,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/cloudfall/cloudfall_tile.webp",
                 "alt_text": "cloudfall logo"
                 },
                 "body": {
@@ -1685,55 +1544,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "41",
+                "action_id": "38",
                 "url": "https://cloudfall.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "stardance",
-                "title": {
-                "type": "mrkdwn",
-                "text": "stardance",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-10-31",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
-                "alt_text": "stardance logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "The largest STEM event of the summer: make anything you want and earn free prizes. In partnership with NASA, AMD, and GitHub.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/stardance"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "43",
-                "url": "https://stardance.hackclub.com/program_page"
                 }
                 ]
                 },
@@ -1752,7 +1564,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/flavorless/flavorless_tile.webp",
                 "alt_text": "flavorless logo"
                 },
                 "body": {
@@ -1779,7 +1591,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "44",
+                "action_id": "40",
                 "url": "https://flavorless.hackclub.com"
                 }
                 ]
@@ -1799,7 +1611,7 @@
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://files.catbox.moe/how48l.webp",
+                "image_url": "https://xps.tail8d9759.ts.net/hackcraft-mod-edition/hackcraft-mod-edition_tile.webp",
                 "alt_text": "hackcraft-mod-edition logo"
                 },
                 "body": {
@@ -1826,7 +1638,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "50",
+                "action_id": "46",
                 "url": "https://hackcraft.hackclub.com"
                 }
                 ]
