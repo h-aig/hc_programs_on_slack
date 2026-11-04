@@ -203,7 +203,7 @@ view = {
     "blocks": blocks
 }
 
-subprocess.run(["tailscale", "funnel", "~/things/hc_programs_on_slack/ongoing/"])
+subprocess.run(["tailscale", "funnel", "ongoing/"])
 
 # initializes your app with your bot token and socket mode handler
 app = App(token=os.getenv("SLACK_BOT_TOKEN"))
