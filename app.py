@@ -1,31 +1,4 @@
-# TODO move these todos to linear
-# TODO move into carousels to look nice. each can contain 10 cards, before you would need a new one. see carouselpayload.json
-# TODO DELETE non-tiled images once done with pillows centering
-# TODO will need to find a way to update the files every day on a schedule: cron job?
- #TODO LITERALLY THE SAME AS ABOVE? MAYBE JUST CHECK IF ALL FILES ARE THERE ^^ #TODO make sure all the meta stuff is there, and by all i mean literally just how many of each is running. eg if only ongoing (selected) is default it says 53 programs, if ongoing and upcoming it says 54 programs; 53 ongoing, 1 upcoming etc.
-# check exceptfileexistseorror   
 
-# TODO ADD FILE NUKING EVERY TIME THIS IS RUN BECAUSE I'M LAZY AND CBA WITH PARTIAL UPDATES? MIGHT NEED TO USE ID TO DETECT RATHER THAN SLUG
-# TODO STICK ALL THE FILE GRABBING AND WHATNOT IN HERE
-# TODO FIGURE OUT HOW TO HANDLE MOVING FROM ONGOING -> ENDED FOR EXAMPLE. OR JUST BE LAZY AND REGRAB EVERYTHING EVERY TIME. I DON'T CARE.
-# TODO judge if i need the import error from pillow (probs not as it's a subclass of oserror)
-# TODO make button colour reactive to the primary logo color-- just analyse with pillow then change
-# TODO filters and search at top, pinned items go at the top (limit to 1?) then rest in carousel. check different types of searches-- can i store all events?
-# TODO ability to dismiss any pinned items and hide under a menu
-# TODO add ability to favorite events with a button and add to another carousel at the top.
-# TODO pinned item at the top with width-spanning banner
-# TODO only render selected events
-# TODO implement everything from the page itself
-# TODO have i said refactor?
-# TODO at first just load ongoing
-# TODO numbers makes no sense in the for loop
-# TODO properly handle exceptions in final json file rather than grouping all l.replace with no fallback
-# TODO there are many reasons this will not currently run on another vm-- env vars, the integrated git push.. this code is very bad
-# TODO current stardance image is a placeholder
-# TODO commit and push at the end
-# TODO convert end date to notion-style: ends in 3 weeks, 3 days etc
-# TODO add auto git add . -> git commit -am "automated git commit to update events" -> git push
-# TODO move to vm
 import os
 import subprocess
 import re

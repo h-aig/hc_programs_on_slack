@@ -25,26 +25,44 @@
                   "id": "recnAjWy3fDFaWxzz",
                   "slug": "shredder",
                   "name": "Shredder",
-                  "description": null,
+                  "description": "Make Rhythm Games, Play Rhythm Games",
                   "url": "https://shredder.hackclub.com/",
                   "status": "upcoming",
                   "startDate": "2026-11-16",
                   "endDate": "2027-03-31",
                   "announcedAt": "2026-10-22T00:21:52.000Z",
-                  "format": null,
+                  "format": "online",
                   "inPerson": null,
-                  "projectTypes": [],
-                  "slackChannel": null,
-                  "slackUrl": null,
+                  "projectTypes": [
+                        "Gamedev"
+                  ],
+                  "slackChannel": "shredder",
+                  "slackUrl": "https://hackclub.slack.com/channels/shredder",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": null,
-                  "background": null,
-                  "theme": null
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/akjw_xKbRFStJzZ40Q0CNA/mP81L2jdt-EcV7ki76yNN3d2GK0DZLsKKEjD5Jfe1pya3EF1so5Uq_Pm-bOLd51-X0Qp8UY02kRVTgIkO3h51g_3RjQii3tXutMKoWhqmc8vZn62Eunp4N1N8EbFEd0PgPbzMAuWVhvutzAB7lB15A/N2VPa5lYcVqmRIZaPUp1KDI6iUFFUSeq3LWG2JI7bag",
+                  "background": {
+                        "type": "image",
+                        "color": "var(--surface)",
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/JQattbz7DgJomsYMpCi9xQ/Ev6X_tfu75kVIEb6twcA-XiesetYzxKdRc-WS9twgRLnLaI8CZF0o0pLqCChZafcvF6a0JkT_Nj5Hy4qpML4eHKvbOEngSW_PGANArIZ7lVBrFAx8Yyx_Et-QoJQ4Od9UHyZI7fGiCqxJruWnKV0CA/UTLDYrLhSmzczIXu7HF5jc5o7HOD7NbWK2hjwlmJc0Q"
+                  },
+                  "theme": {
+                        "text": "var(--foreground)",
+                        "textShadow": true,
+                        "accent": "#DD1440",
+                        "logoSize": 120,
+                        "button": {
+                              "color": "#DD1440",
+                              "textColor": "#ffffff",
+                              "borderRadius": 44,
+                              "borderWidth": 0,
+                              "borderColor": "#17171d"
+                        }
+                  }
             }
       ],
       "meta": {
             "count": 2,
-            "generatedAt": "2026-11-04T22:03:27.286Z"
+            "generatedAt": "2026-11-10T16:49:05.883Z"
       }
 }

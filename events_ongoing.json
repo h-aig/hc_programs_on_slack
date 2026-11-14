@@ -1,6 +1,43 @@
 {
       "data": [
             {
+                  "id": "recwyD5RhnTkSq5KV",
+                  "slug": "crossroads",
+                  "name": "Crossroads",
+                  "description": "6 cities, 5 days, 30 teens.\na life-changing journey across Europe by train.  Earn stamps you can spend on your event ticket and prizes like laptops, and 3D printers. We'll wait for you at the station...",
+                  "url": "https://crossroads.hackclub.com",
+                  "status": "ongoing",
+                  "startDate": "2026-11-06",
+                  "endDate": "2027-02-28",
+                  "announcedAt": "2026-11-09T15:40:54.000Z",
+                  "format": "both",
+                  "inPerson": null,
+                  "projectTypes": [],
+                  "slackChannel": "crossroads",
+                  "slackUrl": "https://hackclub.slack.com/channels/crossroads",
+                  "requirements": null,
+                  "pinned": false,
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/7Lwo7Bjtj35enJo-czj92Q/b6HbJu2M150omvkCyEmoyfER_kszDTbEbJ8RMSZHpwHbNOlFM4rXzds916GPazCpqOM6oy92vf4LgUGMxvM68It1IqP0X-AuqMfQV8Mvze9rSzhqOPtKMSApuYom7gTGrvJFoxccs9kg3r8SBA2fIg/g-wlxZufQREhTj9WdL5T1jA5b23q2TfyawOVZG21bSI",
+                  "background": {
+                        "type": "image",
+                        "color": "var(--surface)",
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/ves9ypbxGFymqoAvL3bVpg/K40MtA3Y5cuh0z0VXipo2MIJxE_hbRYpevBNof6CA-ii4cRUdbpttCyUSKAAmg3G_I94MBV8Y17ZY4m6vF8K4ZFLgnVL4q8lrEir8849LcSIQdPrhu-hX-KudDaqinvnZ8qlUZdo5qbaqfOxEiUpoQ/kWViZ9aja5M4gntY3-OzkbK9PQeltHOAq8x-hGfW3hc"
+                  },
+                  "theme": {
+                        "text": "#ffffff",
+                        "textShadow": false,
+                        "accent": "#ec3750",
+                        "logoSize": 69,
+                        "button": {
+                              "color": "#ec3750",
+                              "textColor": "#ffffff",
+                              "borderRadius": 44,
+                              "borderWidth": 0,
+                              "borderColor": "#ffffff"
+                        }
+                  }
+            },
+            {
                   "id": "recSLEhdZRO62F7S1",
                   "slug": "player-two",
                   "name": "Player Two",
@@ -19,7 +56,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/player-two",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/yngUxo7v0jugGU2e2nnWAg/1M88_xiyz9bBcr6G6Ekgc07m0KzTcXfAnhQPwvBQWBWmNcpkdYm2Oc20lR8yT2F92KIRcAKbdhWV0MJNRg9rVgoyPdU6eUjfLxDS6V99rZecNQqhobPbZb4nrqAqw_ZgCErKBvfshUGd6WQw_-_0zw/ZIot6lYNwRZ6S_zpUR8UvggUuO3lZHH5H9pZxs3WUWE",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/JqckHPGxOy4fCLzC7HKgBg/4wHn-P3KZj5S_Bo0gzmFzZOzeWQC6ME2g2J6SalWYiCnZXDD7Sz4obnYrrzUNFa12BOU4TMHHgFBpbmUzH_UQNoRQ3nqFRPeuSsVGw4ichh7Z56udp9XWoM_NDDIBYpsC3NyMbgwsMzQsmMSjiIZlQ/xAPvnLowp7CblhjW4iAKgdebOlsEGUxJE1y9paT8eRo",
                   "background": {
                         "type": "color",
                         "color": "#1a1e24",
@@ -36,45 +73,6 @@
                               "borderRadius": 44,
                               "borderWidth": 0,
                               "borderColor": "#8fdcae"
-                        }
-                  }
-            },
-            {
-                  "id": "recp9JGAi4IXDC7Hj",
-                  "slug": "chipper",
-                  "name": "Chipper",
-                  "description": "Spend a weekend on a simple little emulator, earn a hackable handheld console!",
-                  "url": "https://chipper.hackclub.com",
-                  "status": "ongoing",
-                  "startDate": "2026-10-28",
-                  "endDate": "2026-11-10",
-                  "announcedAt": "2026-10-28T15:51:38.000Z",
-                  "format": "online",
-                  "inPerson": null,
-                  "projectTypes": [
-                        "Software"
-                  ],
-                  "slackChannel": "chipper",
-                  "slackUrl": "https://hackclub.slack.com/channels/chipper",
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/Du8grc-2veBzktymf21eyw/8YWjYy0db4yl8zuEFGFswbnvI9wv40teIRk-bJFbNuv1gd4ffcmRqifuGDREpm8u9aEyWs_MAtGGcyyT9F4G2oYCWaDPE2AEIpHTWHhQ5imrSXkLB2TQajIQ-zPv5-TdfU3lMGbub643NDBDAVTsog/1iXRk_B9GYScouB_miOOtQ02guAvYN1PHTs3StaD87M",
-                  "background": {
-                        "type": "image",
-                        "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/KY0kmf4EsNX_OsvfCw2Zeg/jUkXDjiAJdNVuXPn4FWYyCr4okkbi9E7Q0ZOx6Zf18Zuflq05QgGoxw7CdMBXXdlStltZFxSvCq2ZqBEwxRxNa7yWA3CIB89vwiLw6gD4qoSldVhHpR-VT1xDq_4UetUhRkt1tNLE_e3-jtKJpr1aQ/I20jUh1J9AP8SupoSZYNPcnhqLz8SZFz6MVIML7B5S4"
-                  },
-                  "theme": {
-                        "text": "#fff",
-                        "textShadow": false,
-                        "accent": "#8ed2ed",
-                        "logoSize": 77,
-                        "button": {
-                              "color": "#4f8da8",
-                              "textColor": "#ffffff",
-                              "borderRadius": 44,
-                              "borderWidth": 4,
-                              "borderColor": "#336177"
                         }
                   }
             },
@@ -99,7 +97,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/torque",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/KeZe0SGMY2qZLfaiMjfD8A/pOPiHoquCAnB9V8lbQM0pgkSf5rAnydZW-5r7kt3J7PFfaeqvxvOWStNUXJv2mVmBb_FZJPXUyiSXOXNOFnweqHcIJR87L13EIEFkUbEyjqF0aEaKyrhUNpe5d6-3TKmBLWCfCzr7DzMTdQplPRbhG4Tet9m7NTilgoNLwTSinA/1pKrasvk2WnKBy7DOht2TLZIh_0iPHdUvJ11FGtAMoE",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/AYaXbRof-HY2BFcHnVoGUw/4NGv2Cy0dzg_X80bcc4UoO1O0AIymNt5jZNCI4WFJpwcTdim9P9vhahL2jc7VR3CFlpy9MoXHB3h0t67yFvHGS6hgWnxNPpuJvehfBKryX55OsHGM9zgD2_36mpjJMPNxtYAw9vrLmpPUQQA-pl4oV9hPNnI3BeZHOB-Va9U0i8/fEZVPDO3VfF5-nzFmWHvzT3zl_9YnMZPLVwt-IEpChQ",
                   "background": {
                         "type": "color",
                         "color": "#535965",
@@ -127,7 +125,7 @@
                   "url": "https://trmnt.hackclub.com",
                   "status": "ongoing",
                   "startDate": "2026-10-22",
-                  "endDate": "2026-11-13",
+                  "endDate": "2026-11-18",
                   "announcedAt": "2026-10-21T14:46:05.000Z",
                   "format": "online",
                   "inPerson": null,
@@ -139,7 +137,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/trmnt",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/ilBCzDhKua632CYgTF1Ecg/aixoEb4WuGuLOaCGjWvCmrOHz8-Z632hY9gyJgTzjO3dNGTTYYldPXoAZSyVjHyE8xW7T36rkBHZMxuP00rtRQQF9v1x2nT8XrWXmqCg35s73BlqfcDdBPnm0Z-9rRIvct3hqtwYtDKDDvQeLTma6g/XzEpkFFFA2thI8gzW76fFC6mR56oohJ6Y24RKJD3bz4",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/UR8NWKk8KKzWIAvSwQnMxA/V-G1-rYBm02c0Les63VJt6y8J1ugEzgLS77SUG3PlpTgTSw8rlJXAppFef3lL_i1DaoS9VT3R9cS2eomiBOiUt40fIAUcgWsmupXosT1aKP25bJNNcshLGgvEsctWldffe2UF5opsF8wD8KpGcM_nQ/J1YBx6XMDrOT2wBRCznuqjWOFeJevOv8p_JDMFX7rfU",
                   "background": {
                         "type": "color",
                         "color": "#452A27",
@@ -181,7 +179,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/contd",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/OthMF0DBlUlz1f9sm97HQg/GD0mcHP7V62zHoxy4Z52iFQomlef4xV4MpuCwZPUYmASOR8vrh0wcKyL69SmgA-mCnUbgILc7d7a9CpqIIly8dej-_f8IECy309ZWNpLfNkudmxa33SxSqHFkWvSpsFUN_w1zgKIQPQ_wJL6wLI3hA/pZZv_jW53BwPOcFWOabxT8b8h9wht4F21J3FTFnYaws",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/j7NBvSisHZuLJe6hUQ3HNg/wW_GHRjceIbwCKuqApf_mdHRoYhHiXBYbIn4W8Koj64GiSI2IrvXgVY5pPbZRXsAyBXVexoctJExmFx6OuPnuD6z5ciL57HaGtKmyv5QTB0SOIKixnyVuCHIMHSLlZ3rGcJ78yTC9ZDzivaNUwwRoQ/IuGpOacbcHBruv0Ke99409AuKlQv2jq8F5tA0CgqGGU",
                   "background": {
                         "type": "color",
                         "color": "#000000",
@@ -220,7 +218,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/texel",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/T-cCzkLoB1zAJTUclWPQDQ/Fz-zNkKnX51pSHu6aKaGuQjR3GxaHcmuTsNoX1RghpEY6gvU1Kh7fH1IUHH4ybYU7_ZLH92OQl_8rOTVVqr1sSawN0_i6rXqVZ-EWzwKBgsUBBKxAg1VbHud9Nmr9tX7zIHUu6CPLvqsM_HdMBuhig/93MYI5DNJ_JXvpWKYApvmsjyi2xplwArUFG_KEfXiDg",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/PaNjTw6gOJ0Rg21mTpzsEQ/tQYyFBNdXU1FGhP5RC7Q1nSNlTqyP7NJrjzZdSoV8El2l7bK1sOFOoM3ZD9ekFLInGp6e2QebZ0lXDdh3mlUmX-FTv9NgLF8T9bMDrHfxGPUSoXmKcBhVBPFhTyvfGDw_XkyQplKQywCjJ1_CcI07A/kGA94TKlxJAnrkHks4TBhKLMlbdTBbADwrZ0pxljsZM",
                   "background": {
                         "type": "color",
                         "color": "#000000",
@@ -261,11 +259,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/fallen",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/zTzd6wm3MNrd90Z6CRvngQ/n1qMvDx7uVcAEFXpqrJYu_lv-ueWrkkkHWfOm_1azRiPFUgUE0joQ-8Cvk_uwVa59HGtxxCdBcrd9t-_PjGWOal8azic7mxP8AYbzQojCZG9ey5WxtEO7S-ii0BkYXDpxTDuvKrKjchx7r5yRzC-1Q/sf1pHmiMztaGWCjz1GmCjKPvWtAyyuxfDMRen5V3Ph0",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/faxCp4L2e3L8-0oRbCwKOw/FcChexM7DDmIcrUoUAPUnaA-NME5E6ktIwVmjJ8nlLomu32KZOvXIZuvnpnGwm2PFxDsnejQXkaXCNJq3E8GXyknFnMpx5VI4rs1xUCEBkrTsXcIRi7e0EfXiRFkve5TOT53bBgKhrAV7HX5vR6b_w/_4F7KO9AayA9YYNX0C-mTXNn2SKP6dQXjNTIB4WbyVI",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/66ChR6jnVuL3bYwfpuiwKA/wmZotVXmWQ3boDBLAiFZA8yZ0ktkxSQFZvrHYwKhVgcvn1VdRBKeqhChHiWz66F01oIP5XOE1R1qRDTUm3cGj5HLjwKxJjRFkHlaZ60Dq-P99aKsypikEGfs6uRbAf0nLNiRC6-ja7X7jvdxeYKI4w/7psnKM46JHDRb1-04Qwcm_1OXx-OXxFE1NS9AsOERqo"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/_S4FPTYytfx3kxNdISWsoA/2lD2GPY_4rSS6eGuUHxaFnpiSOsn2rM5lKk-5svSTRvhj2bZdZklERh4Ltv-eUOM1fyP1ThM6Z1wjYkdanCqyTzs-DlfKICI-ShqCVviX6Yd2e7Qak_g87exQuD-UIXeAOpks6qNSkjbDM3E9TnX5w/rMJp2-KSkwA05-cBR358XgKQh7bwvM7cfzg2jH4cMO0"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -298,11 +296,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/8-pin-grant",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/qTu5BrCqgLAdO7WkFZEcKg/07_WYmqC0QU4Sy8l8AlyBuElybSMsezR7VmkGta7hKV3btXprv2SpVgUpipw73H1HQ4BRL4CKUkcllJy6EfazY88ggyjlvzqKADBhL5qi9YcfqW9_And5SVXTMEDWd8cg5uKuEzaKFpp95XPz8QJmg/8HHrzExqrNT8BX2zIaBvU6kzrE-Cue7vkiFOBE6Sczc",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/TjqHIQ38HK1TBJKdpcYBfw/Lh8ZMlY3dvoTCsCx0O4a39CAflV2kQNdcEHjXpeEwjOKK0FVQA_Q0Cm0ohdY5XlAxue2Iq-VhkAmKKGvJRk51Teg1WsKAuKNn2Yk82WvBjMr6XLOBI4Mi98BpYto3l542cR7OYG7fQasGUoKL_jKEQ/1iDFEwIR8_9kfjf8rQYBMJlL89NfKGzUN2ft2dcGUdQ",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/3cFS-pwX0ni6aF6HbM5Zrw/N_O-nCDRVUKehvea8b2FGhxt7MSfiRBonPx3Z3N97rbOcgM17qCEeVHLfOx7cgab7dJlwvsxrAmPCT2QzkOuWqvGP_4HnVXO6dsNmTDfAkih48sljPxTFFi0zCl8WHcGO3R_ivgzUuAlXpvyOYjpHA/Vc3kPJva1TvLnlbHNN9aBvDMr966VTiWqeSxysp2x3k"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/60FsmPZn_x-jpmgFVOoOmg/IJ9hoERmA53Kyav1CbQFBba9nyiwxl-1DpYrJqjexcNcEFQ9JSUGVlJXluL4ldeCS6V6QtfND51vlQDLMXyPsFHiWhYhAqv4lBuB2wDVk-p3RsDeVLnqMWU5qFVSfwmldgKZDZCcls6fG9vRcp0TFw/emJbrTGCJbpd4MA_LzjrXBS8s04eEF1KCMSiJIIXHU0"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -335,11 +333,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/grandma",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/AVuwEnVjNiAsqQ5OkH4hsQ/TIhCEub_Nq7HLFDju49BgCBJXLYrVn6Ds-hLZCGXEJ4z9TEWa7DfVMFNgh42RqRWRrEFcE-78ChhMV7eU_iva5yhYYarFysyPJHRqBYOG0j7AdcYtjcLH6F1nbml-Z9NpCctB9e3KpMOm3SvGGK1QQ/FKk4nHf4GOIzN1JGfW0ppdsiZUEvTICs0_UrEK-jMDM",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/70UdDmuNa0_JwV5MF-VLXA/OyFgoNAdywhkVXO8-g78vHa-VpeRWHHTKqEGgk-ItryuW8yi_-Q_v14EgQvm_foDTPbqEvKTeEBEgmDYiYCQbawKzg3L8MkRTOgL1N91bvnBTSxkmHHe_UBy3-Ixhd7eRK_InJBzpP2yVctd4WsZhw/cdde5SdvXtd0zEZXYHPkTLwSvnHikSg3vI3Vxjjzb-g",
                   "background": {
                         "type": "image",
                         "color": "#e3c97b",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/rvIAthmsoUcjEFy3l6K8VQ/_JL-Ibhzqh3Wjb9whaGZtwkQ3fAZ6qYZQnaQEfvlb_OlvqATyC-6YJb_ooYZOlsV7h7LUpEKnHEEGMtN0f-_hsrV2vieykRzIyHhhfAzAECMCyV6LRpP7YzJnv9wyqC-8oZAdlaMQ30Ydh7TfzMcYg/ATJsBKhb2OMNZKJXDK6hoY1eOQ9HVyTWJN6AlqPkgDU"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/oZ7yXHclf4unDPwG2dajhQ/JTkXOAXoRxyjmAZYEpI0j47ad7sFuKcQP2SrJwnCTrAvEQfjBN-yxWFwvEFIu9cY5Vrm7uGVIUoVgcnOXJGCjrMUtuxH8QKEGIjfbKAuXJcflUQR0tEgc2iNweNS_Vrv5Jo19BxdCwH0HHVX2dAveA/lhu1hZgiPhQKG397vTQcdGyp_wm7_xRrMwiRbPVSp60"
                   },
                   "theme": {
                         "text": "#a47395",
@@ -363,7 +361,7 @@
                   "url": "https://cubed.hackclub.com/",
                   "status": "ongoing",
                   "startDate": "2026-10-12",
-                  "endDate": "2026-11-09",
+                  "endDate": "2026-11-20",
                   "announcedAt": "2026-08-11T13:05:12.000Z",
                   "format": "online",
                   "inPerson": null,
@@ -375,11 +373,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/cubed-ysws",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/mSPkZYdu1Cg4oeTG_SFNoQ/zXqPEC5ZFckAtG5IWmymY0zZyppKMzzVtALvEAb0sKYAJnDG7OWgtT7wXgSYMUZ9zwe745rP3ch23Ej7ni8OHuH22cZlLesFLxEVTNRhXus6E_OwmhVKw8w343KmrSUMkmzUfUiNidhaVeMfUifloQ/kvyieBnmRH8jnKwheT4YDhSqcNNScfJbqoT0vJkSMMU",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/do65xu9MsphKI3hbIptaMQ/T80tWtcFWnM8uVlE12NEYCX6fvcMGXeEcoePMmhpcd1vY6CzjcQu3WQXx4maqjpTXbmVTAUjHHXeDeWoGLO_FV8QWopp0Q_2ISWrPxIDTswTrnnS7rhKNHrf_LnwF6YDpv0IF4Ql7Elp7KbYfHg6SQ/5d-4r1RgUj-TSorO-MgKK_UkRb__HVWgTrvPJNntpe4",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/RWkl3yyiK_Ivqg4KIlBr_Q/_jXZ1frwX0phDa5O3XnWadWYOiJpAFKy5xLqsYozstt4J4y2Smdrnb3NuiIE9RExnFVpMsxbp7WI3iNTzKa-MRDIK1vZn6fVG14M4chwzoQPsZ_mLSxwdHC1Lmzkmphq_Gaooy7YTgntk_X5--h2ow/VVI6FnHqbedA6B64BviATuWXiB8Fx7JlR6lRedLAV5g"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/gFHqA2Wk91nQDHnRVruzIw/yGKR2edY2cSRtDvlB9DB50LH20vuZOwn8Iy10kkIcQaSJLUI_BWppgyMYqJChIU5rvyUU_Gg5KIsjUYW7C_9ezx6dVdOfknkttsY-m10sBZ1WPtKlLzXmAQrgL2LnH93sNWjbJZY4S__VoOm584uMg/kcCtBAppVuLB-ddRbkVKXWEpHNApctCT-uccM7sD4dg"
                   },
                   "theme": {
                         "text": "#241f31",
@@ -412,11 +410,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/embassy",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/DiSFCIXtUtaCTC9eTRQubQ/8d9CAYXffjB0w18eaM4bcaGJg4DP_vjXjAMpgwP44xlg_ZWhim59fZupL5RdUB8rPQOUGctyTeugdD_Mw6exT5MEf-w_XC0zd8y3jqiTHROha6VeWOJ2aGcqJvmdzT8XdLUACfQwXzN-6wjzyFqy8w/i1Gqjbr73ruAILUNtB460YZnfBs4suD7yxm5R47X0Ek",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/IVuZYudV1NjreR5pq3DRNg/sSBi2V7TmG1lYTZx5GMu-WOb6lzyBWF23oTvHoXj9WaycfjhE3GkEg6EAUmQApFZ8hKFrJTKO6cZjIL24onNeNOd4gp-UM1hLtFD3rs_oAb0IGbVYrDvOgKo-nWpazrxSLOv3MAyijIKc4KzesfjJg/WeOmXfFrMe3UdwS3iiwZY_hAM1-LH9IFjUigMhvB_s8",
                   "background": {
                         "type": "color",
                         "color": "#000000",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/4vyKidRYvNg5oSoNqMrPew/OWtXMjXNUSGKDM5uELKzsI1U87wth7uz0amLx1DBxKkwM8k_mFiOpbUHEvLrzSzLVSGoJMg0NQGCIvDQK-4UaCfZogFWACwPQopnCklbNO8-CQHJPz9X1QpfJSFAmc9TqFjGVtVspBzOl9sMBfv1iw/MWQzjIGEKgGv287eWsu4v7IXBJ2bwIop-yEFj7LYAaM"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/lRz1676L5s30GSrk_yDisw/qMLL1qg-GjuKz5e8rEn_NrWNtnSCHEVie7_eZ3wwhwGnTHlKXSsoZde39KsYJGjSSD3ixwBhVeER3xPyfMMDQck9A7Tt_8_fBNNVk1UDXT2bas95HwYeIm5eA8ay3uNVzhdealABcFWwgAQlPV7QHQ/-Ey8Ci-6MpsnfLywpPvCc8cpLFasgT8xMF1N3OYOpzA"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -452,11 +450,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/mipmap",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/a9UbBBh84G9GfWNzAM_nKw/veedbfXdSo7kOIVKTP0kp3JZqk3YGWsfR2wUdUvvc32tGvOWxvhKaFMEnSXEjeSVN86Mg6pQabAhJcrvtLhbW6Ru997W07GOZzN1tMBanqaaKoLqT5W-V6GnTf0EL_BNZ0vyq_jZ6eK8EvkkXz51rQ/TxV2qMw4Y1XZimp7cjKqUdAOnHDnUycr5fmShYrpS34",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/46RCJWsHxskQqG6HkMU0cw/k9lu1iK-Rt6rwmP0ighR99_s9rT15yw2Jh1o5I2oOIxqDIa8yGMCo2etYaLLn0uNqi5yNcFKxuML0q8KJ9XOfdGVhc5c7fFv95nlR5_XPMB3-YiV5-4WsvEAAjoFd0yHYGrlJ9DHtQzAXNFaa_g9Cg/Pud-thj7ojeHO1NvCya6GH13w09q8bLv-mS8U0moCvU",
                   "background": {
                         "type": "image",
                         "color": "#462525",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/YyvtZfY5LbZT8XKrJ6sSqw/YLZUNGlSV7Q13EqCZOx8C7KH9PATqDjnG8EomFnIpZDOnB-jXJR77wgvFA09y2YC5rGsopma4iW1lS94tzVfVSTZKUqaPObT_AloVha-n7sXdVVsbGaC1TytfRKN2wlo2dBGrHv962-BbE56RxzyQQ/8KjEFsXLVHSiLDDEgwZGZdsVpMzObOWBONfRS8l7Gp0"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/TvFP7UW0J_owsOidFl5EWw/MTeTDG3uAfnmxgNt57gT6kMGGxSLFG1jJIIOyo_pQAPW-jpk_KKhXdfheSaBnTc-nKHmOQnjCgQp6uMZow6N_yR1FFBjKg8mkxijFCd5QSBNkABO-B_vmbOkY-P5Llkbp6EcrALv3U0M8FRmSSNc0A/n_nYgqztXsBLjFSC5krTYS4jIwjuKERXc9xfVs8hARY"
                   },
                   "theme": {
                         "text": "#e9d6c1",
@@ -494,45 +492,6 @@
                   "theme": null
             },
             {
-                  "id": "recbTHmv1Curu4AJT",
-                  "slug": "snek",
-                  "name": "Snek",
-                  "description": "learn pygame and get stickers, plushies, drawing tablets and other prizesss.",
-                  "url": "https://snek.hackclub.com",
-                  "status": "ongoing",
-                  "startDate": "2026-10-06",
-                  "endDate": "2026-11-06",
-                  "announcedAt": "2026-10-05T18:30:10.000Z",
-                  "format": "online",
-                  "inPerson": null,
-                  "projectTypes": [
-                        "Gamedev"
-                  ],
-                  "slackChannel": "snek",
-                  "slackUrl": "https://hackclub.slack.com/channels/snek",
-                  "requirements": "Beginner friendly",
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/k5r5fwagGfx6RJDiPJbhjA/3IZRRLqW7-NfKXGp8HEgZIo3TeuNomTvu47rW6N2VQLqavy3PyLA_0x6vhXqDFB6ptPQuFNHFiGQBFqP8msrzvJE9jGf_0ZND2iNXq-ByyXeGlD8R2G1FNlygbzG2g7ajcUl_oo5bBnl2K5vUeuSAA/zJmn-POCPXM_1FnYwnR-hkVAD4ijFVyfmOAYjeuT7TE",
-                  "background": {
-                        "type": "image",
-                        "color": "#a6bba9ff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/UUiUDVCw2y0yX9-N6zyVlQ/gW-HMz8Rb_EgmxidK6Zv5Hv_PkYgnSX1FUmmuzxnU59ShySHUtoCi4ryxodZ9gHu8sN7ebC8g-gUrdvWeK47RPV8z99d6dyUWUOwQ52wxSw7S075B_ECgI49M0wJ2EdQ4pND5ZXpdoaqn95X2HsD_Q/DJagwefpfBDW_WFVftHGCAPERo_7pHBYOQuE4AljWcA"
-                  },
-                  "theme": {
-                        "text": "var(--foreground)",
-                        "textShadow": false,
-                        "accent": "#ec3750",
-                        "logoSize": 120,
-                        "button": {
-                              "color": "#ffffff",
-                              "textColor": "#000000",
-                              "borderRadius": 44,
-                              "borderWidth": 0,
-                              "borderColor": "#17171d"
-                        }
-                  }
-            },
-            {
                   "id": "rectMCKqCrwfa13VZ",
                   "slug": "paper-clip",
                   "name": "Paper Clip",
@@ -553,11 +512,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/paper-clip",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/hMnA4EcOmVBDk78wv0rwMg/_4gpcUA8mXdjiWCwIDiwqm0b3jwKq7jQzk4Qfk_qFCCCfx3WWCr2S7NAYO5gu-fJmNNUq09Q5snN3ZGrBrGJ2kzI61YHPJ_hDCswCsw2pa13b6lTCJaIceRIwkW64gkSiNr3KLWjfhjuQ4o2uE3gyw/nBAFPf4e-knyDmqHNLP64w6XsnLBIyh8mVQItZlbulk",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/5Zm0jBFIfBAcq1o23GkCAw/eSvRCjtSdv0CCmTQN79HKfUme_AHPknoyi7qBywnzty2VnTZnOXRahxulIjxY1vCx5EsCVlmp9rYgn0hgThCGAoTletC3S1EipNV2KmzymfReCD6XU2I6yPF-qhN8f36dnwr5C_e6NuNaGaR_f9Orw/r5IalCKttulECwhpHUXcET4AQXmC6IE7J-2aN2UKfes",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/UVf8x6M0vf688DPacG0drg/tjJ-rV31LtxYy51IgHaw5ac4AxxMt4hU5Iw6qJseKJBMdshA18n_7uqssi0NAE4g7q3HN1jprHslrzStQ8eqBvTIzHljeVrQ2dTkuhO9Zhu17HSd8luoLu_JXbk3Yw5SvjMwL3AM0Jq2V7MdS9cqJQ/B6wSMRL0iJz9ZXC4lwkpI22OrgTRp-vLoZf-xGKoQk0"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/3t3BX50YLotOECZ03gVvnA/ogU38B97iLOTL8FZpV_aazWzWJ-p4XmcdVlZEDGL5h6PEraW-eIfDwAo_9lPW_D9Hc8U4d0UTzvm5GmGA5jakpoSGXeP--IgrixPV7b6_BTqeBK9yj9LEB3Yib4n9lKkZkEl7xDRkNANeXtX4OoRyA/e99nwRS4DcXqiS2uxMRatIfVytzcgAsqFfSew4Q1G88"
                   },
                   "theme": {
                         "text": "#231f1f",
@@ -593,11 +552,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/half-life",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/LiY5v65bzoXYaDXPjRHT_g/OgPwzlM1bquwPdwvu1rbi0WOw6Ovdbts5Pzvlh7tzTDcyGQPwFp98hPAI_qOu4uzTRCurGpJD9gCxf-pq4ogNPrJXxXuR-ywWxUlOzWkBaWkW18uTpcTKRy5qFt3Dv4Kpvd9dVrDPUv2wDlLyqhsPg/IVudOVmpwniY0-aBXwFhImGZuLEUAVLWzr54llvRi5w",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/LlTw_vPfKxR3_hqQaxAkeA/ht6qwyFAYCiCuKKqIa6VjKZ2annvceu3a_uVW2xnHX4uVZZHXacIfT2CTEF99kjMmlE-Xqsqsbj-atSXutDsKKT79DD6kE7rPrEKMb5L-0OIYHKbquFSvwb4yMbCMisUXQe-7D1hlBiwPqsHzvbU6Q/vd40O1CNqexWtNGSfwt-Vs2Ao_2bZxDFAl9eCnoHG_M",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/yrBflEpt7eqPrFMgJKDWKw/_-4sPCpeULhuaEFG-ZrCqRJ0ajy22iKg_C8n-6Y2rkj2IWpAq-LdJEU2Mak-lCL_LSox9wUTKmJrB2h3c3wklS3djXfL-UXV59CwNi8g8Zo8aGTUhm3fCbzL95jsqyHGuqtwoV7oDA8myjKyM5r53w/6dhVpAsyxsxljsRrUDoLjIRyN4tm6V6tL_57WmGGm0g"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/tS3NJ0LOr-KfAsr8IYQy_A/YE9-utyYYX8YbYmwYYrWp045lZnWOxzlO0fqJ94xvN99NxB5EfoPcL0-hOaazrTwOSKA_ZEGuPcVdbBAFKplRw40Qe5bQuu4NaZ74GA9Yu7HWvbwFxoxRJy1SES9w9ZStcGhkiv9SUcQrW9k5BI2Fg/dr1amyOd8Wu6iOGwm-BdlRUzJKjL_q6MnTL9TYGNi44"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -607,48 +566,6 @@
                         "button": {
                               "color": "#8ed3dc",
                               "textColor": "#31222c",
-                              "borderRadius": 44,
-                              "borderWidth": 0,
-                              "borderColor": "#17171d"
-                        }
-                  }
-            },
-            {
-                  "id": "recx7UqC7A5JKJSRq",
-                  "slug": "hacktank",
-                  "name": "HackTank",
-                  "description": "create your product, go viral, pitch to VCs in San Francisco",
-                  "url": "https://hacktank.hackclub.com?ref=programs",
-                  "status": "ongoing",
-                  "startDate": "2026-10-02",
-                  "endDate": "2027-02-28",
-                  "announcedAt": "2026-09-24T14:03:04.000Z",
-                  "format": null,
-                  "inPerson": null,
-                  "projectTypes": [
-                        "Electronics",
-                        "Websites",
-                        "Software",
-                        "Other"
-                  ],
-                  "slackChannel": "hacktank",
-                  "slackUrl": "https://hackclub.slack.com/channels/hacktank",
-                  "requirements": "only locked in people allowed",
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/h-kBstbqcCBLUqwJhYgn1g/7Wf35DsArs9gTMkOtX3j3KpRdO94uX9EmrrMwEF8DyJ6-fAkua6bYu0B_b9N9hsaX4WYK3MYAmeK0HNGskpA1Hz0hQtxAB1j_OQ3Tny-6s04eKjmPc54X9hl4gG4IMEn-clex9vRCDX5ogYchWXEUQ/6Z47HlWlL24rgCTyghfR7Me77LN8061rv9sYQWLsm-w",
-                  "background": {
-                        "type": "color",
-                        "color": "#f0652f",
-                        "imageUrl": null
-                  },
-                  "theme": {
-                        "text": "#ffffff",
-                        "textShadow": false,
-                        "accent": "#f6f5f4",
-                        "logoSize": 48,
-                        "button": {
-                              "color": "#ec3750",
-                              "textColor": "#ffffff",
                               "borderRadius": 44,
                               "borderWidth": 0,
                               "borderColor": "#17171d"
@@ -674,7 +591,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/go-ship",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/9ATjDdghUWFuG7VPB2Jq_g/brXZLqfCeBPkCvBCdvNRDcM8IVX_tGGthFq4fkJpAh9BS0BpFi_r8nsXkwdKLlhHv1ZRMXjClZLZNAmz-jMS1G9vST4xrDKlvUZKWLSdLOnzNleNDdcu04Br2CeQcRPvjgWpRQFr9y8iTqk8mH7FfQ/AdECP6aYnJerIPOvSVjqlNgLmGYZUi1TjYElw4XGDpk",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/hg1T7wATadOPaSkMYtCCgQ/bunPCxFzWy3YWK_pHQjG8pa2XDs4RgMpHR1Mnak1u1UUubwz9egEj2jgMQFcwSiFMA8eGZ-PgcMlwB-Vq7tp5Ner3d7McsBdXpl9CFW0d4Q_JPNYGav8GGKmBmtGqvmcDu6MsiBPnWiKBPnOi2fd8w/9RLBU17Rx_ANoMtZcYcjbBQKX6ty7KoXD0dGVG6WZHY",
                   "background": {
                         "type": "color",
                         "color": "#f2fdff",
@@ -714,11 +631,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/fabricate",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/F7e9HsWvzM0FuEp072aQOQ/Gre2JG_p1GIPw_yCHOXeD--hBBVWQ6zaKx02yIpmPkRmicyONA5de-Lb3Xw_AVNoLlVHphznLaGhTg5yB-x7UOdy04xw3UIxyE2s0x9zAHBfxan79rKCEBWoaeXWAmK27cNv47VCn2j4LtpzDV6Gug/LSiXVEGO67lhIzr1nV9khQXhFKRnBK6fYvD14zv8DCg",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/TNnyA5M8iALlTByXZCOLZg/LQ32NNxYxrC5hWCWjDKfxsH0x9EjBB0TZ2veXBb3oY3MR8AbI_Z9aU7ya6HghWYzgBsL4eT7uPv2nTvyMAGJcB5_yN1txf2_pZpCXPB4Q-wFY7IhfXRcCJ3hwRA7NjICK3LTCm1H2_-80hrIqQeMhA/snskEUQYoPNEXHqB82kd5hwRdqkT6UJX1Hqy3dHaJVk",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/ii25FeYcSikZNPCk9RoPBw/eQPqWzXhbSiOBeCa_8fqRvv154IK5Eu_JzujCswUg3EVC9Nn_C5cAzQ_wgWOH87Kz0qbbLTwffh9e5GFxga8Yn8FMe6cx3ntjySNxDNd1EnuwOMOPDZheYrTMmkMYPITLJ-Gxg4B9roaM9XxLY8_kg/PKE1rR75Cxp2eFcA5pNP5hoET_Bt5bi0RPVyQt0gD3c"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/30-7BfFHMtNp1PyThWNqcg/u_Yzr90L6GP14dHbMIFdxPL3I5CS72_V-nwqr39NYQOdQlMjevC49WCVNUKyPkKI6GzuwlWcHIAqEK5V-5bs-eu_D2qBqGq6dtXLcPOrJe1AmYMkZHPb2sIOXh8XNglopV_FlD1NCpUArgjhW0kehQ/9wKcwQ8MTTn1dHAbIAEeQ_u5Vr9bjsIZoiJCkj0IDc8"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -754,11 +671,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/asic",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/QbPgwffzPIlV0qIelI1k4g/aDkJiPY1BX_VVnvDDmnDHB8uB4pSo3iwNAih8HHujPDql-j7dME6nR9uvWSCowwH36eix5iEq_euIN0GZ-viR0Yn3vGeyIrtL-YJPB14zk8W_dPZ-0U7qjrE25211YMa_vcuRxqZ_3GnX8JqjUwXsQ/t3mRt39RZC_XDXHa-LmhWOlnLJcwRiSktEkg_h9TCko",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/NXOiT-a94s9QhizMMJm8rQ/b-Knhl01by8fu-z0nVQ8OhXsZVziF7-Su__2VWgZlTCNY3MTwl3JKGTj_iRuCNfljNSSybK7DtVKTN9JNrFI3mKAnkRavSWlsW3uSwU3e8dq5Gcv5n8DlGJsN3kgGl9nlwj4srY5nshrgtGXpjJaZQ/r_VbtRDHXQt5CGuDT8r1-2s1L87J3DPtruryXSc7J9U",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/fICqINk-1Lj7yUvITjtO6Q/W0ZrXUJvhwWF1drRuWLmtzbGALB5ImdQ5zhQgpTgIUpzf8ca6OxU4ygjxrCQZhSPHWHjIWuDZ_VMeofomjS-4Zqm_5V1obt2VwSWCJvjfbpeDSDbnbtopCWUXuaEG7ynRuHsKeMmhWs4nvrsa_XtRA/lL2eVBd_BccUddTuNmAWVGAruKGmQ63pSQe5XXgbRbs"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/St2dE7NwfBEd_f-ec1l7Ug/O6XJgmlT67SeKBlqnXObVfgDg1Q27-gUfpAxfeikCAyvcpv5LiGu65x9WhslCpr0huBHkCd5_Gd1_lL8JlpSfOdlqOQnw3bNF2sGwB-0I4_7EmqZzA4oXtowRkRAgn6ORENcPe1EZkuN3BsNwSJ-og/382bZ3W6vbddWlPvM6oE1W4Rx1Vyg2ln5mhG633gy-Y"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -793,11 +710,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/terra",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/K9lhUsRe0aWIIk6wW8fW4w/zddSf71gwKbCymUcUX3qSahyP8y3kkNHLbGdkDXVfXf3Xso_VMmA_l6oPRaqnquFT9kl3z-TTIedfpERkHhyEpdb51ohmWdNitxpMiHm44XDY69ICncxTCOp1gG0f1Mkn5FdekJnJG7LCZJIkWcYdg/Eya3BKCB-sFc0FAuFQpjHm82-ZbMwl3dz2jSCubT7Ic",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/WGrd8Cf_3ogWzC23-DUqWg/osNXkwVe3HvXvZhoU70BgelfQq5Mjl5y_cJwi3_cAQIrrf2TqBZjbSAgTMsYEE7ekkBpVIsZFWmQyjnQuHPY33uvAXGzba4mRy5R3QEbdlWoqdGBBf1qlrcDm5sh9NAN-pnNjly0OoMwgtX4DO6_zg/zD5l3vu5N-kClr__qp-UpIiKjPqzN_v2BOjY2lJKQcc",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/g0DruZKlOMrqvAsfHNBdqg/Zm2CXr-0UvWMcpgbriFSmUBk52Oqz9utQp3y5XEhb8guAsadXB8Au7uOj2E--4BreDERjah02REzzAHnxQy50xQu2mPb5pYGyP2ecgzLoAwqhkOOQAKTorpN_FyLZp29anys8bz6mOw550XXsvHnqw/MbBxpDMQCD84CnP46bwicT4L2wm-VEsRCB5XViRtGZ8"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/co0MmjMRRzAV9WgN0h209A/8yBfKA-SvmuOskmgQpJTXX1iHHNpikx4z6Vwa6nMUZxca837dhZJl3CI5Z5jSia8QPvZrT8O-I95wj4RPHzGyRM9nPSYhZShWtmHh3NuFwq14FOToUi7unjeQDyHezsgHh81J60R9MoTxpUT8UVlfw/QQp0TUhohjS2ndtXhLEsdaVl0S6a2dBhBJEnTBLtBpQ"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -836,7 +753,7 @@
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/mYX-SWnpoQuVXvVMjcfHbQ/h5NacdiTrPMHs32j2JW_tvxJn6K2md-1lSJ_aFNlzSW22KKrQxgTa-jz2oVN3f2RO65RsA3L-Tfj29w46a_igDmKtyZELkb0Z0uBTiYe1lohY1qsntf_buMxUvk7zRDII2Sx85w0qgonibPu2oK1qA/IgiKl7HOJ9nJCE6BFC9GYaLKQ4Jw5KGYTFftQAlz168"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/mvSQQDTTYeidyYCxmVK8ew/kbCzqgwW8edb_p4XPVp8Rb31bg38YUwnh3zz_lDP2KJ0SQx4bVyjY97zMRfHbx-2vBWYUgR6KXgIXbKkeNaqejOQAhiIJHe2KEjOCm6ND8QLM4l_XFrsWuJbUL3Ynj1d_sF8FBfxcY1bQNgk2GX9cg/SICXHiI1VXUY10iiIn33zYdhnMiAV3xao98FqrwfgJY"
                   },
                   "theme": {
                         "text": "#f6f5f4",
@@ -869,11 +786,11 @@
                   "slackUrl": null,
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/ONizE6yJUE9hznOTLHNVKQ/SuIkeuuMsL2Y9Ho13kvcOSm3w9aA2xIEmt0KrmWet_Q8DYr2AAZSHhfDcRjRujsdV81U39CAH2WMcA3Z2ushRKmQ-NQc282oLVmbHJ0uDF6-VasAViijV8wDf34ivk9fKDWvjE8WJMErlTCL9D7grQ/29bjhdBh47ZvqbTLvAaUNUaWRq9knbVykeOoCoM-zTc",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/WXT6uSdB66SCalXN1XCEWw/hSOW_bcm4rK4oRzVK3d-mbvZHjotgGJ17mKVTpklKMgOFN1wHs5Mm8_NEM_qFDOsDH5kFue_RjTFyK7ZL0lzJ6WtGl6jBVqhEEGuEdK1bDd5OG_XE872pCFhdfFyHKBoEso7brRnbe4Sjgf6RWeqKQ/aLwUWWm7gQpc3KV9UPrIFxkHRM2kQhQ93aaCsBcTDls",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/zMkWBY9c46vGu2dvUPMtpw/-HzNRJh6iIMvxSwpdbITf4cGwsPK00pQmQvoqo52I_AO24CyWGJJI8AT_arwv0vU7EjkIKSaDtipf-QuOva56GXo3x4y5PiRo48E23D-LQINIBxw7x0DaHw9Nots1qfGRAOaAKiuoYx0Bo8D2WG-yQ/y4lx4_joa1qnbHJMLR5t0GeS-P7Jo0PnyngKc2p1-oo"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/MBacw_8nhsFV3YyXO6WpYw/0DtfGQzCX_eT9_g4NnQkkkHhteHP934H2HcIYdjW0_DXRb0e6i_-xK7klRuMvRG9xzKnqCQfCSWGvHTPqsInPL5mXXEQK3dMPh4IHDSyVPNPwgreSneuj1ByNTjnzaWf-rFA1GwfLvGaeZieHeVGKw/Hs1PMJFuCv5okn3gi5Nibmqar4_JXa_G24I0vIqyUic"
                   },
                   "theme": {
                         "text": "#e5e5ff",
@@ -908,11 +825,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/atlantis",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/ypCWrreUzLd43Aw2i3IOHA/ePHuJJwFD14Jvi3-R1YVcuZtrxlNtoUKXN74cRa2WY0p78bggSew7I233FbWmI4d7J-pW55nw-WYGaDfAozAT7Pf3P7zePsbwTtLdH3tpbRaTVNWC6Q0mNlHFl6dvGL6KpLHXnWERivYOXOWO-TdLw/u-DdGFaeX0eIXlHktqh0JFb8jjjJw2-U1lk4AVVh6zs",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/fyErfjWGbqADmGzDSVwvyw/sMOxUHdnIGsPXiKnVBQQnLGbYgnUkH8mSRJ9ymuCgqSxr-iZtLObHcVg5izMy2VBnvRtwBjdk11Dqs0LHrKboBI8WGTxjQAjRCVzLcilDBQRAcLYuj0J3k9Y4Y55zu8PEeVgYp18-ZXYjSOUxYmLXg/IkOpZcFZbrKH8NhMcJJJ6KY2zs2etZp3-pDdm5UAoU4",
                   "background": {
                         "type": "image",
                         "color": "#002c43",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/dQE9UtdBPttGBCbQEeLZHw/oE8kRxfnm6pYqnXAcSWlfgOBk8ggF9dIA3UAd24VqEWKVmuY8AADcn4_EzC5uPNPEqPZw0ILOg0zNNktHbPPUPCrRycyvrYpq3Um8GbLiqlyO_YrjNuo98LPbVJye81N2U2FzRqrZEBavMCFr7l2Xg/DCeqH18IxdVAqE9h0q3a9RSN10O3PDanyGlyZ_FwEf8"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/jDtILl9jduUUpP_DuPbNZA/6VzGhZK92G6WL-NuzTrlgsNTIjbDFf7Pgk31mXOJ8cyzuyoe6fy68Jvn1gg6xRQ8vPv1hHpQHwis97FEtLkYMFHNIJlfq7obhTT4P6pOp4pNMjLur272fyGkRBGuHBNJ87M_-ueIFNFEtFEFhT8WMg/OogPMNlsdQByEajuld_Dwd4_8hIXBD1Kkmyuxlt7pJU"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -956,7 +873,7 @@
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/5Y_IfzpQDmEzcVC643BdwA/L39rqTr9oU7-Ln9U8VRvAmCeGpz4BCB9mZQotmQkC_MPP-VbbtgBKccaqQkclVE83pm6-98S6GeA7ZuZwedDk87Y67PdJJmw8YEsLFDPcP8hV6h0tsIj5KFVbvRRRG6YTnhbaVoTkw1FWPnG3bT3AQ/uQg_kA-N7JxFTqRWv060lnZ9l3KUzse_kxBSQ8BBlcw"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/9pgqFiqdIsBRkh-vXCTVCg/aH11n6LnVqa4hrP8rc0yQm-zCSpNJm3LHv8rwjAH3oBiyM6vreS2-g7LoMcm7CpNhaiMv-86PjAUWBEjSOiBgx_wQsSr7LU1H36DVnZqxwJYeTd5nxyb3a5zN4YZVqyCmhWvjFR0ejRWedr3a2l-ZA/TFD6lMpfukY89HVOG7V0w38QOSEv7DUcMTsfjrtFW8o"
                   },
                   "theme": {
                         "text": "#dedede",
@@ -996,7 +913,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/twisted",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/iGjenwfz5Y4hbP6CN5hCpQ/aqXOK4CcxSK6SuB5ORg0WvBIjv5BQRhs59hKHdiTCAloJeZ-hT9oDiZH41aYWJVXA4WJCsQyVBDOSkdZbt5DOShrzJ1v553qRwlIXhzD2J8EUlfzXzYr2kmpCJW8UfYU0CvrKt6wpug6Q8TQwDFgPA/VsMOkf-iwYPjXYJawCIGTkiwsqY-JhEu3d5FWRrWUpU",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/BekgkxOFwCI37ZeXcSSrSw/_IFq7b7uarucajKtivjAKPseDMQNfhq_EQdcLYQPqhD4U96deCWb7EmPn5z0CxHLqUL92gf3dttg8QyMs7qM-5TqJHSWO0qR0yiE3KsqrWspqcoBPXkEaauZCDHgfAu1gabikY-AtbbjXFTFXuTGRg/kRpYrE29QbSVVohwnqc37bm31ZYVo28XlpGem3px0mE",
                   "background": {
                         "type": "color",
                         "color": "#1B0D25",
@@ -1013,43 +930,6 @@
                               "borderRadius": 0,
                               "borderWidth": 1,
                               "borderColor": "#B96CFF"
-                        }
-                  }
-            },
-            {
-                  "id": "recoVgK7m7y6Dibuv",
-                  "slug": "orpheusathon",
-                  "name": "OrpheusAthon",
-                  "description": "Code for an hour and receive a poorly drawn picture of you as Orpheus",
-                  "url": "https://stern.hackclub.com/orpehusathon/welcome",
-                  "status": "ongoing",
-                  "startDate": "2026-08-31",
-                  "endDate": "2026-11-05",
-                  "announcedAt": "2026-08-24T15:52:17.000Z",
-                  "format": "online",
-                  "inPerson": null,
-                  "projectTypes": [],
-                  "slackChannel": "orpheusathon",
-                  "slackUrl": "https://hackclub.slack.com/channels/orpheusathon",
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/Np5t9i28lzghNTX0m91T-Q/1A_ClQFS_Dax9zAw6Diow_4-GE0EwufaQe1co6CgZFmFk09YM_PmvtR2ClzskfQGu3LRAo3FYN5GEk7eFM4cF9DE7K0aRiiPlG-bpxzHDnSpm2Av1myJfA_mR2_nnrb5RWg2mc1QRcrTG_c7icLaLg/DBdC27ASeCzB0SCwssmaqv3ZTdwrIlgICeRu-6tN4ig",
-                  "background": {
-                        "type": "image",
-                        "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/jJP1qr_KvKtXQC2N9dCEHw/C2QQPN8XKCJTFuMd50kBmk7429sxkw8vWa8BkZGdV2vbMObse7tn_QOK8qa_jnfgzpHmnegEbQaLb1TdhPOnpm8l_qOKD_t5_-NtqkdfXppivdJ_z_OiwXAXKAWK5mzWpbm9YlnLhQ85o7PLE_D96A/VDmSSBDJl9xBF2QsJpofdHeVcvDMe1yovVCSBjlrpdM"
-                  },
-                  "theme": {
-                        "text": "#000000",
-                        "textShadow": false,
-                        "accent": "#ec3750",
-                        "logoSize": 120,
-                        "button": {
-                              "color": "#e1364f",
-                              "textColor": "#ffffff",
-                              "borderRadius": 44,
-                              "borderWidth": 0,
-                              "borderColor": "#17171d"
                         }
                   }
             },
@@ -1077,11 +957,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/snowglobe",
                   "requirements": "Girls only",
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/nFgEXn1rtwHqP0G81X0j8Q/DHCuhtBb3KnqG0Y5qBLdGq6vD16AyU1pekrfnk024FbO9Jtzlfqpl3RJ1hl8K_hxOdH1GboDR7i4wW2Dh6gZ5iKTm6X5c2CwtnUBawx3ewdwWNUCCoqYcqYLs5Rf7IPdO0eKARaaW9yTzdCyZPTvYg/coMUnwMtLC1yRf8p88kqjWZFpRGAIo4COTwTHh4H1ww",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/PmvMXDbkuP4Ypd3iXLm3nQ/daGmanl9FJ8yNjBf4IU2sDqpDQZygL_hMrUT-Yf2rO22q4fidGj4nObwycWmBOBeFnaieVCE2WVsNEuqwJHmh0VXfPobCp4UIWSqb0I6O54hXOmYN2nUpu9S9XA9J_91qyglzceb50vgV0GKe4626Q/TesAR0CbKWREpY4kr-1v5iBLPcHOSt7FYzI1_E_zFkE",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/IJ6XgFofrcurJDvz0xBCgg/2vCwUTyqI4NWZynh8ys0QsGUPBKh7cFoVBLpLeRDt5ZkEXBMvvc2VvfkWhM1SWwkl9x65oivKug1HH7l2hc78Wjfj-dmaSMWzPXnQn46x9GQVidfSM0icQmggIQ5V7txNjmKOpnhNCsqMgniOewPNw/Q92CRj8cKa0-HC9VcUFECp6d4l6dR3IHN4Bmfls3gLY"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/m8Uns3KMqbmH9MpG-CReTQ/9PtW6GWdVBhXJJQ0mIQ009JgHhxgnYtNjhsJPG3ems4-97wbVmrDqT2AQULqJ344EJ7n6gISMCKoVCDvUyjeT9nMq6qvFbBpMkKHvmCaeziir20S8RJhyvdDDhPXYGeQ7MKrpH8nT8hDWLuXHgVhuQ/NRLdLoMgxBrWEcApCI_zk2vf1nbmtjnA8tGEDRl31is"
                   },
                   "theme": {
                         "text": "#001eb3",
@@ -1118,11 +998,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/hackrail",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/k34xk9HDMKxAJYFTZ47qmQ/vBwuuv5VsG8SgMVY69pCwslm07tizVHQh8FwNisG0tiRW0ClhT3SEwn8bVrhjKQJj6odsMxawquy_-9skW3BqRanqP4O2LPSUyLYZGyVq7IqJu4PpRyBp_5Lzn_089U2cXcmBFa43doN2M4np3vpsg/krqGBnWaAQvCz6RT7dL_pw0KocIwTh1JJoJ0-sqrgs0",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/s0q3UwLerSJ8-InzmVVJ1w/mJHNX-P8tSGAnQbp0mA5NhgF9LGB3Jgd4p5Z7HpjMPutLE8G6Kg4OeuxC5yh32w2czLcDDYScRHFXe6rbxcMKG2-7uzzTZ4u3n3djTwRnpIMpqaCNSNMRIt95MOo3VaNQuiq9PXR34az8PYFIcSv7w/nbc0fOLK9pbdHQWxzGnQM6Ur4DS4qgSvC4KLnRys0y4",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/6PY7qaoMS8Ait3W2uEeeIg/rCXSbortlPbntWBGOHibNuD8njuSe_UZfbRCUt7K5qNBncy4JIsKsCIMu-7ZBADoW_2pw1mgmBThif8fssYKv0pC5VC20-wvDobMBnliG9joRz5T8Xs3GLXG_GZs1dLdgZ2vKMMELtavYcZUiLzANw/JogjEF11F-N1IfRgOhbUy1AUq7cJjdK3RRk2z9Wu88g"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/vPitCxxnyXwTkQ6UKsPsrA/bFlWkap8XzBgTSNlZi6QxHL8O6kRin9SxlvXA6M9UHIsEA1JqCXJxcPaMlbMAEo3iQybsXaRYkPiiZdxe-0UX_XLzok5_DiSAbD66apd5Q3_Dz1r0h4v5kgAFQ2ADYcbzkPn3GMiaTFHJJmjcv2OUQ/3O1975QXCwG0TwyoT3EqcBHYG_bgYfbuDqY79AyirLE"
                   },
                   "theme": {
                         "text": "#fcffd8",
@@ -1158,11 +1038,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/third-space",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/6qJJmPhQl-cY_3St7HcFhg/-ieykyDpQNnLw1eSltVm-iIK7DUYRV0spjHdxv6K0Sak7Pa5cDhsSG0rFnnVd2imxwjHO6Vwyt3goP2hsxJ74dsGtOWciLFn8rcxcXZjqxM4JziA6hmijIYkkrxw-rMwV35_yZQzWFwWOVe4TFER_Q/iuH8kDe26tmnh0ViMc3_BRz6GBLVt3gRnpP-8uSc-2w",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/jkyPDKdOmSWZuo8RmHb7tw/qNsQQExymdpzhoHt5w8xVdqFo8Mbnb9Ev2OJ6-92gkK0XUr9r-rpxXf6_Kpw_F1U7opDp2jHBQcYOCOgCohKfUVv7aiBBMorfXjo2X3rG0NDR8b6EZ6EYfGbLJxRUbg7moike8ZiDieIn8xUr-fbCw/0nlXVvIQ8-pCd0z_DL_fuKy6i1kGLXXU9RRSf9z00Dg",
                   "background": {
                         "type": "color",
                         "color": "#423b34",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/dhrgvDgNwRJvlBd2xNG4tg/v9hoXrD5c8X5hLSHlqUFq2DZin1rlAdezexdr0Vm6HzmrMWnrhNL5mhGz1B_WLVVZUktmNVXYBWtd7Qdxr5r5q6AIfD_LuFrXZ6Z4UG_0ZkP-6g25waY300ZYSlUBGhmW30DSC7iH_gWztiwGwl-Xw/F0E9PZXFd9liBD_IQn-lOHrHLzcEhW9y4MfPOtptFEY"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/SwuJLdqhXTLtrs2sdDzJRQ/t1Syqqa0YZaZ0O4-UHXlolEqs5IsORqfPM5U1ChFahPTAeNYuNkDZLWv-qKRDvCrBiENKvfSZGGEDMfVUZkG8wOa8l_Sbz2SQNlsvoHnrhWiNEfkxc3Aah4xJ3XaicIAw-0KWMLIOVQ_Ie1eueivhw/lB3-bxQRc9SviyhSBN-0ic2ip_ilJnA3kZeE21I01QM"
                   },
                   "theme": {
                         "text": "#c7c2ae",
@@ -1201,11 +1081,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/haven",
                   "requirements": null,
                   "pinned": true,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/3UxPvt2iK8H_DhCWQHgbcQ/GW-IAGGQ0sX7J_p9Ie8XC15OyHCtCCEa9Fa-EYM4XsHssqKuiMiZ0q-PPLjjIo2k6yo8KIiFfaaAMjQNn0UutnQRpisTBUZJhkkJIld9sxl_3n1FETzCaG_gBxrl6hluQl8bBiLXnvqI7ykV7In3Gw/6DkeyfzhW_2vruthkgcQqk3K0WTZp10iNfINo_F8geo",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/ctIUYAJNV8BQ40YdAftHmg/TONgQhDJwGFUO_c5e_yqNziHLx9he43YosBbmEHOYBMUszUB-SaqEKUsGfWkVKfiybWKaX8d9-4byScJwh_KFQmMyPw68vMPvY-p4TeutDxHAFzDZNa2WKj6pjde3Qcwf0LKnBp6RFyWclHersD8hQ/8OQfsx4rKWqTIwBFaaNlyZRfNgYJoSOO3ZDdXDFjtd4",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/XGmPuGHJWXsPKwUXgHLWWQ/Ym60_kqsU7yJ6z2HLQr-MkfWhGdOBFQXdj9M5AMH5aJln94W-vHQwLtapQ-qWe-h8VQ_iT_EfLlSVCLMmHtOHVSuB7MFb_JYqsX6g1KoRUPnY8PJjBTzIwn_A7iIYsDP682beMo4t74F_rgxgpOcwA/r3qMM2_3ZsTnCHIZutugxy-UvY4JkiJ6ejc8I6A3nAU"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/Svb1W6LWbyQJBEseT1b9Tg/jDM-PKPyqjbT34BfiW4aPIk4dnr64HltFPAQRCE1Sw3iaPCiPOLHNXDf0N2_tSXMOs_xjcEmfyNK_cTHnILrO54vnyOcN_tim8uYN78opdnSsjeUfzhzYRi76yv1TydbYtybPuKjBY4SOj5-7eK83g/MiO-9WYOeH7-ApzZNavDQyAWD-YdzA4_9Wi9qZ6MY6I"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1240,11 +1120,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/folktale",
                   "requirements": "Beginner friendly",
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/AbSp2yKMv2Exq8-C02qImQ/vYFCbfW7PCV1TBCChHqc8_LvCgUA6vPIrYaZUo0tNYvBdVuvararP5THe8oAQj2_EeRp6T27_tRlUD-J1M4DDmA50bAj5vVsLF7z22CLdMBGQk-lGegsisc2a-iOTJjGZxqUTXgeDEgU5r0kkvRN1w/CZYoKN-jXbTFNMBqmQ-iXXs8UIgmimpvXA1o63XjvaY",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/d_Up_DCmdQ3P-MFfC_eVgQ/aQeXUhurkGNJKVc30fqEuRC8YpCldQzHpz6flZgstcVtbbHuoieK-HgVdxv235Bp6gecO5NCmuC9GW55arAZQZzYNvelwGo-BoRhQOlKbbe75k4rLAp4RzuyScOLmtpWGZxSAbCGEWww6LKyrqA5-A/QQRuFEdpD9uPDDXmOkQzJg3-2uabwkLY8LdTT2B-EvI",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/Awvnj2dQNE7glfoDTXbG7g/Aj0sX-Z2qxoah-bHPtWKbq4yJXgybAwUQNN4VVtaNhc8M1pWfVLJT_m3xMKMGcpziSHU8I8FkDM5UXGt5cFJDO-Ls63oQJskDJjE5NO8CD1qZE3drKVmFJ9ZddNoKmQkkPcV9CDJ4FWyk4xGpMe8ng/7KZOmuIIwISS38HDRCV94rJiKLclBPW8i6-wQUcYJxA"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/9kTKseuvZple9ptRwKT83A/CgnzFRivlGlRxC_hyG7uHZDm1vkXIl8OdfaBcEurSvOjJUl3HyJLIA0RGL_yiOTZHrgFxHuLsuW2f_J30HEfdjSEBvJ7txy4NDq7AKP8Ovi1jPsw7MVoqJyVsAVzjMvboiqYZ19UPU7VOwjR5HbcRA/D02Nydjjss1bWUbznGAIMPT4vnGY4uJ5OB5lsewcoQc"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1268,7 +1148,7 @@
                   "url": "https://pixl.hackclub.com/",
                   "status": "ongoing",
                   "startDate": "2026-08-18",
-                  "endDate": "2026-12-31",
+                  "endDate": "2026-11-20",
                   "announcedAt": "2026-07-29T15:17:42.000Z",
                   "format": "online",
                   "inPerson": null,
@@ -1280,11 +1160,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/pixl",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/WsvGXP6ixmn_3zhBkhpxIg/zywjnT45WGdrKw2Tgo4rnwRLIv95EfruF-FSKqfFYcGna1pjtAtqCeCDO31630yj7-8lLDwbZUG2BNdTi64hFJSAhzN208iBBGK1YWNSyxFbHezFNtm9CwbB_QNKnM8BmKq07J_cfL5Gl6BQoNFLlQ/PFlmMhN8VmZYERxb9ZdElf4OeDJ26y6ceX5LeYNFS-4",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/xW2dlhDAT6MAQgo859ZbsQ/e_7atfWLjYtQCR_8Ht5iLsDYGBKATz3jV_c1oZZhhupwYj6S32hcuOiAbLu-jLyM4T3p6Z0Na4JXrl-UpqOCPBbU9WVuGWExV_XD0Nda65C0FhlO4NHlrgxW6KlxKmU4I2BXFDoyN3AYxVYmTdssUA/tnLBX-RQh54O2BFypYZbD1nIKEIzKWMA7hd6oLbPxh4",
                   "background": {
                         "type": "color",
                         "color": "#f5eed2",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/wGBKjvH9wiB8WuiXGPY8Ug/2YK-9x2ItOrf-_53AWpcA4PyAUZG78x2wcU8RWvASSRGGKJojGvOuhuqWrRQK9K8YBHXF9lCZ4rL3tIojjXVdfmfPvZQeqkHHsR1eEf6hVtmqDx7hdT_M_jaHRJxGM84ogtYzHJ4fpl_2auzNaFhpQ/ARQL9-YfWmmsC-ceb3j3QSRpRscrIaEJjMesOJqmaC8"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/C2Uf8rXf1L1UcDCgPt41Ew/mh_RKDTziydSYfF86CzI3uQiptmJmuItUrXCgog4CHoMgMvF8_yfHl-9XRddPNHvbmlKzbL_fDl4GBFUwEqHK-xVxGgKr5T0H1zBrhFNxkLeaPkT-STUyAW7MrtPY7OsTStGsGTacvyg7H7S_G26WA/CF5RXRK7xoz7yMufhWXlwEVYnpfPXDVENQuoYgxxfkc"
                   },
                   "theme": {
                         "text": "#000000",
@@ -1320,11 +1200,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/forge",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/syq9q5fJfVUYBYyKired4Q/5sKi9Oa7-BYSvFnyu26Z5B8Zyc2yuThbSP909bC4zy2546zV-61utXW420981FtxktiOR9DS6AeYHmyUqxkgN2OEAUhPy34PC0G3NHcwQyWXbvDI8nrhzJXWVWGgI3eKJK4TmuliW0IdD068-m9FFg/YZYMdoF1szCtol0EcoiWrMWasQxtn7CrlhGTZqL7Moc",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/DcXfFLFGtWZNK0n6ykbz3w/caJW1eZFfzrtghIst91qzKOcU4DUCWqLajzVQNUV3G5-HcnHQ-HQm6oeakND-blHew_qAybNcu41chA-BbgKvyPG-P-i8k_60XhiqoxDDqODmMncakjaWjl_RLTYL0xrDVWd--6l9wpOUxoNueUdjQ/dXdr3b56-0V6yHSLP3b28dqtzWpEnvwmLjuoBtQC1Lw",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/1av76NtwDVhTsFvWPA4POg/gbQOmmPvsdoLNHEgn_RPGUbWdZQ3Nrkl1nk0OXRD2luBK-mYZXV4J_kV-bnYkaU7Cm-Wd77BVoPJO6jT7ut9IRs1mygGVNJHNCJX12-kvu74WMTNJygDXm41qyKt8A890KGzhbLQyOJ0GipCY8vLHQ/-VRgWEIehE9KBdEjMB6HcstXsKkTfwB5iv06IkvvhCA"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/ErJr0SkoTBnVLJdUYdWSVg/gFk782zIsybmS-b3qMg3NYyM_P60JwoY_-TOikFYqRJHpGYlp5_Ri1rSDbCtLBgPmfDZsW51JZrrpZtzpc-kw5eC9EtLHzvUQVuCjGlV2CNlVQHAJeIQkr2Z4iwl528gUNPUcodHXb64EmFhLykjzw/wAZuIzASsF33Sg5c8cm3w2OWO_G29gJNrxjC3sz419k"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1366,7 +1246,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/coral",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/a_3hIIG5A6FqQhMesdm2_g/fMhfmVg52YzTFxFHHzn-knFth8j_fY8u2vGxFHaMaR8-dMZUYS_GebyAfDCI9wK7eBadgGLir67wXqdEmdSbaAfg4V0lHMEkscSq9Cn5xSC9n_cmHWOLTqKMV4dvpNTxeNXrcxm83X_HkJB6LM9jTw/_cvueUBOVnmEd-yDQ-WpyT3aDIquyOzmtkjI4Fq-ung",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/BVIrudL_P6VayGHebrLUrw/_O675GoJOpsfFSTyPboTfPSOI8upZrCNVuP0Otvy8PNdaMgU-GnoFyOy00928uKOLSCtIrv3Da7UnM0lgEatgifuC6P9CI9JelaI3ul7XGlfQqBM5oe0tGQd_6Zc4HCvModh-J6_0jbPsdqF-2-RJg/tmOAgFZTg6LWGdlp5jNVgRr34nyxWOUa1TBnxi7lGd8",
                   "background": {
                         "type": "color",
                         "color": "#F9F1E6",
@@ -1381,54 +1261,6 @@
                               "color": "#f00000",
                               "textColor": "#ffffff",
                               "borderRadius": 20,
-                              "borderWidth": 0,
-                              "borderColor": "#17171d"
-                        }
-                  }
-            },
-            {
-                  "id": "reccvcg8xwa04ntOH",
-                  "slug": "phantom",
-                  "name": "Phantom",
-                  "description": "Build creative projects for 50 hours, then fly to an escape room hackathon in Philadelphia",
-                  "url": "https://phantom.hackclub.com",
-                  "status": "ongoing",
-                  "startDate": "2026-08-09",
-                  "endDate": "2027-03-12",
-                  "announcedAt": "2026-08-19T17:58:21.000Z",
-                  "format": "both",
-                  "inPerson": {
-                        "start": null,
-                        "end": null,
-                        "location": "Philadelphia, PA"
-                  },
-                  "projectTypes": [
-                        "Other",
-                        "Electronics",
-                        "Websites",
-                        "Software",
-                        "Gamedev",
-                        "CAD"
-                  ],
-                  "slackChannel": "phantom",
-                  "slackUrl": "https://hackclub.slack.com/channels/phantom",
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/OTd6bv72a_4ut6d5y5lORA/L4RtLp81X4xFAkcQwWtjE6RP2WaeGeCS52p43eUlPcMlT0kFj2tot6zm9mYKQCxKNfNcUvg_rsErB2eN3C9g3fZ4fVb8eRWSQ0Y_5g1-V3hjlki1k5dsa4cbce0eIWh_4TdDd181RfzUH8YE7EmoZg/NXlQFbQkJVqTQ0MQCGS9YbTFlMpq58VqlzakghNqp40",
-                  "background": {
-                        "type": "image",
-                        "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/gH85bFtoHdcB45A6C7BK6Q/j8GiDwEgjgFg2YAAoMd-TDY2qJQm5pyPFxONKQw6OgSlbC9em-H3IZWBU2k5iky2Gg9iNnqL57W44csAewXlvHAIpUhQiFhWEDirTs0IdQW_VTh3gfnYq_fqNZON-73IPerqG1M7TzEBAlhZxq2aOw/OnaMHgzT1Sm_6tegxA3en9JKCo_-w78_grp9JlXURqE"
-                  },
-                  "theme": {
-                        "text": "#ffffff",
-                        "textShadow": false,
-                        "accent": "#ec3750",
-                        "logoSize": 120,
-                        "button": {
-                              "color": "#dcdad6",
-                              "textColor": "#000000",
-                              "borderRadius": 10,
                               "borderWidth": 0,
                               "borderColor": "#17171d"
                         }
@@ -1462,11 +1294,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/leaders",
                   "requirements": "Only for Hack Clubs, start one today or convert and existing computer science club",
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/CuKHtpvyR0t5V1elw-XUOQ/qjLVaihCWx9X4yTetWaGMMoKJ0yA5BzzFDSez-SUIEMY1RisNheGdL5XJ0j6FJn3QffN2aoswNs6MLpdani2UVp7JzX71Zi6M77gY5LEEA5YaxGBNhLs_iLdcefBDHTVn7SZA4jen_y7HqCGlY7Jrw/-bFDV1oaGXMBmbWJ_NyBmvRyCj_1s67ag0MWwHsB8bA",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/Nc1FFCEy5EXanbIfz2DmRw/X7cTNpWIwsWy1hL_9MmQzgKaXyfnGBsU3P-VlLprtDiM8Y7ZUGN_xRI8JqoWXI9fs776p8JqJmVvgSemEcNror_GbyP3o5AhWUDkfGJjMagwFhmAsK_BmLOwans8ksTJIgHWRENJXp0krNIm9yz3dA/yktUz0NnxQfCdDTYYnDY-MvMztj6gpe1300HpWldlIU",
                   "background": {
                         "type": "image",
                         "color": "radial-gradient(1200px 500px at 50% -15%, rgb(242, 114, 127), rgb(0, 0, 0))",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/cjTDchAreHomN9mKPCnfLw/zueKWd3m5CZ5AmmRsJLQi0qs2y5VJKzh816UltOuABboww8WLFxELxDv2yr_IWibsPm5gy8TCTtkTobI_7TgQNjvejGe84FE0wYRxuW7ngdkmqyHsGF-HlB-DOI_JeHKcnZSK4QYZCHr49lt4whvBw/5TmIYVF5sIBHXFyT_R0nCmtHadQLehzDBGB234b11Yo"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/bakC6jRvIXlWsIlTad8VDA/i-UymxF4OkzzvC1R9luYWVUXcYnSoae714-ERtl_-nXvYxOWVFIVYxEe50TfWVvJSUfDeFkxIk9bJFuKlEQZ0TlIKtDU-aL_7jci0A0wcCTRKwzkyHQC8LGqZJqrtY4Ok6tPAcqVqs6OBtBxKGWT7g/ot4AGVLYMPW0GVlNQVN55llwsHwpzkA0GUPu-8ZVsro"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1483,40 +1315,48 @@
                   }
             },
             {
-                  "id": "rec3js5RbH8Yqw5XE",
-                  "slug": "cloudfall",
-                  "name": "CloudFALL",
-                  "description": "Stop wasting money and build the cloud yourself",
-                  "url": "https://cloudfall.hackclub.com",
+                  "id": "reccvcg8xwa04ntOH",
+                  "slug": "phantom",
+                  "name": "Phantom",
+                  "description": "Build creative projects for 50 hours, then fly to an escape room hackathon in Philadelphia.",
+                  "url": "https://phantom.hackclub.com",
                   "status": "ongoing",
-                  "startDate": "2026-08-05",
-                  "endDate": "2026-11-05",
-                  "announcedAt": "2026-08-05T07:21:11.000Z",
-                  "format": "online",
-                  "inPerson": null,
+                  "startDate": "2026-08-06",
+                  "endDate": "2027-02-28",
+                  "announcedAt": "2026-08-19T17:58:21.000Z",
+                  "format": "both",
+                  "inPerson": {
+                        "start": null,
+                        "end": null,
+                        "location": "Philadelphia, PA"
+                  },
                   "projectTypes": [
+                        "Other",
+                        "Electronics",
+                        "Websites",
                         "Software",
-                        "Websites"
+                        "Gamedev",
+                        "CAD"
                   ],
-                  "slackChannel": "ysws-cloudfall",
-                  "slackUrl": "https://hackclub.slack.com/channels/ysws-cloudfall",
+                  "slackChannel": "phantom",
+                  "slackUrl": "https://hackclub.slack.com/channels/phantom",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/NF479PcAOpeNHl2CQx4kJg/1Cw9Qrgzx9KfHPCPLJcP24Rt2tIHK7k49GMUE7YBYE9pESnd1E_xHie5UvTGREneJyVkYRsIWNwNYl4nd9fAEOTcRe8cBa009BBulEvfOoh3y4e_1uyWRVf0i7TYFmvkGEM-KGnZydZRHBpTFidleA/GsOJW7l8kqDflfRIlGX03nwum_25AnsLBKzeJmQ8Urw",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/cLVDEfHzwTmVDSJNtBe_3Q/GUXv-yqS9RjbuPoD3q4cCNjFzwK09yMFO2rdWiMRqjTjgthayz3XxByF-5DWWaPA7Ztkz9bOlfI6DBEXXdYfYcWFyKco0v-65OHhdkKBUgqkAwhvb_VOdr8p29Rt5hCxwLdQqHddeAK3CRGwKyS3sQ/IXoPsf4w3S_BZvJegfqy5ec2v3ZmPLEz6yM7uMzS_0k",
                   "background": {
                         "type": "image",
-                        "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/ENP461H5cS1euQOKVN4Ebg/far56FqPTUR8NMDk_xzo8PCXrMDORmjodNWe9vTCaJDPGRuaPJy5n6fwFejeMlN775LH0Lge-YNDnWkr7rTb-xNQk3XWu6ICGQSDwGJ5O34VEzA1Wmnyv6YkXdsiWqQwXBeNyvRtNpoFJ7XaM2kZjw/bHEdqc_3wjyYKyOC4I8-mmdwU_9SXeKAvG3XmvUWyEA"
+                        "color": "#ffffff",
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/Wl2s12DHieQPOIGo_aRp3A/qWST1wHybHquK4CAfeEdS6E1PoKY-HpCOgTPceKq1D6a74zSvtD4AoZ6OXqj7LUcd3B5plKKUqd0xXaeNADNIYhfePA0tJhk-w2gW9cUWIsrabV4YeRB6o9WJRrXHb-Dt-4fvmNiB3f6BQhud4AnPQ/GirERk7Zguvsexc7Wqt4lFvOntwsEmbgt0e3LKQ9hEo"
                   },
                   "theme": {
-                        "text": "#000000",
+                        "text": "#ffffff",
                         "textShadow": false,
                         "accent": "#ec3750",
                         "logoSize": 120,
                         "button": {
-                              "color": "#75ddff",
-                              "textColor": "#ffffff",
-                              "borderRadius": 44,
+                              "color": "#dcdad6",
+                              "textColor": "#000000",
+                              "borderRadius": 10,
                               "borderWidth": 0,
                               "borderColor": "#17171d"
                         }
@@ -1541,11 +1381,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/re-dream",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/aVv0RAAIGAQiHCYfjfAMHA/8jlHMyNEhYfjoNKPA37Pc2MkQlGAif_NKjLd1xO6FPdMnjI0Bin7xCyfOnmx2KS5K8hSkxmPHgqPKDfMeCSHHLWYISt_3NH7ktpOB0pQy0g3C5gPfaukA6fuTMFH3jrDxeq0hj59iJQA-SSlWV291g/ZO2fJb3kn-IaRZzWriprTYOGBCc2qCbXxdJCaNUBIY0",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/TZv6QY3OMCdTXGjJWh0few/bsWfDs4xhsya3akkrQD9XyxtZ5nM4v3dAFK9qKcie1A3bGDbIrgx_jkHhfGyP2F5WOJuvmPQmfPKYJ6AgyJfSU4QGzQc8TEdHF6Cp9Cf60gAQ-6dLrb4JE_kw2m4ObaIj_Fq9erO46tUY-fQefGwHQ/XVqQpauU2yNEDfAYIgGrLEzVDjxX-QCyC0twDiiQxec",
                   "background": {
                         "type": "image",
                         "color": "#000005",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/orU0WVI505g9LpNZ2x-_Ug/anTjHQZtuqm8dHkQxEbz-zqEUZkWGZw0hgf2vtigQMjU85qG_H4g70UGJI19Su11Erwy5VwzWeuzKyi5ccxHLNpOfrWF9TejuhKXpN-YEOAI5tsS5z0u0Cqljnr241c8uCc1_SuG0cyg8rDhqvy4lg/RgZN8cYnYJHkX2T3thMRIULt1qby99ylEvTDmWZzoQc"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/_0NGbK6ZgxPNgwWmYxxOiQ/I2R79oXIbUVjEgKSg2aaFASPCjgjCBxzWq_-paiOCF5RMDq8iRWHb8tAgNKljZknl9sWbv_NCZOsNOsvF9ETZXDml3rsP43GyzsRrhcRFQZnyirxubOGoa-m-3GOro_YKmnEPZ6s49KyAPxRTNkmog/K-Vf8yDjDs_NmrM03QsNlSeEAI_MroHyGZ1hWf4HWsw"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1580,7 +1420,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/flavorless",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/FlzCYWZcCSeu9KqfrRcBNQ/c94XzvzUrydN4qKoUMFRx2diytPAUZfmVMIti6r1K16g2fVmFtORFsd90KvGMguFzA9ofoDNeIsbP0qPWJA8JMIgva2yNVC8O5VrocwuC8nzjrNmBN6fl2yLoqYSXynbTWihqkFzgLt6JIVGnGSySA/X1BbyVPXCXbVGnTNCVwU9ZYnfOvuxyUb0AwhOyi5MLs",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/PmWqOrSI-cDjSX1lP-jPwg/B25aW3_0kEwoqk8VBs746GnI8hqGhZXTyAdV-QBrUZ1ifOhu7G93ohr_ecc8cW7cvBPEptYPEWEJD0G5dfCfMC1bILwRUBth6t6qmoBu53hGIkF80SX5bnDnXT0Mr_-f2wkKmeqwXlO6DGJ-8Mgsog/ZxaFutf-EPIZCIlQDfndWVtyi9HSZmBwkVB2_JPqa6E",
                   "background": {
                         "type": "color",
                         "color": "#ffffff",
@@ -1617,11 +1457,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/vibes",
                   "requirements": "Clubs only",
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/xM3XYgKFW5v2YKnfq1uHCA/aSyZYgWEPeOeIDeMGwsqeBgYCYf-mLJOPdB7D6pHPUCD4cy6QDDGANpuWg7BK7nNxgl841coG550gC0oAISK_CglSnLjkqSsghsNpktpHSe6hqga1q6sDyAIud8GuYLgENUYlq-lTF6YKSUdjN-Kzg/nY63z3sA_p2k1pBipBPYw0izWmplDM4hOesRXtUdJGw",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/B-lHFwmgReVlB5ioUzB6pw/fk9BhT3-Rnx4PI3e1sNFRoJNUevd4vcoDWUIE34wvYHjizAdj5Gs5pjC9vxbqO1k9mp72-tHCPCryBXrhUFC9x-QlmI2agnDwQStT5Du_pfdhKj-HhbQ-yXz2k0Gcd84x1ffzhXR0nqVdGo2d3DkFA/P--HcnJHc_2c7r_iCqH2CwK8SHD5aWSS569bY8cuj5Y",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/6cc8-Gt2w36Gny962qRfOA/PsaguSXOpOd_mqgS7Zbc6U9U83kz_HC5jDWYsBnBa-80UiJlHEL3BrWyOY5uRbDiiq2Ft8KTFczNW2yqF_VIEW3JlYgvQL6QVkF_HeAp6OfSP5zhDInDGYNTPzh1SYj4p-3gS2bz42hqjayYt6cjLg/neFXjYgZqQVc3WHIxqv4JiB3oDXYH1NxuWqKe36zh20"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/aUHxwUxRuIM3lbV4iDoJRQ/Y_Mxy1HZtciwRvho0tO4ue1hP1z07I4iqj8FSWgKdj7K_72aHt0znFyepFI2W-bBEmvjq0DCKXUTy7J8tKGn0ArfqiW0HkSrm9gRHlM64l2HNBEP-cJpj8BH8SzH0m9qNe47zuQLr723CaQ5OBoHpA/xRq8YcN92kUTh0kjJJ83FO0mvO01Ebc71z-sL09ime8"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1656,11 +1496,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/fusering",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/7RuJQ_cuuMBbbeQk6P6Atg/5qDx-jfOphrm57TpMC5D2LuPmV2DrBBWDucyg-prPjXIP4LZDVWGTrFgFT9Hbv1wCxICEj4bgDgqMUM7gK6fAYPix-0-4AA6XwKYXT6H8ayJVM9sZyFIHEGsLoqdDqzv7qkU5fa5pFb9P0DrguvEdA/5GgZjvO8vzRU4mq1jh_CdqLpkJAG8khvh99QwlO4OSs",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/3tV53RncUJ1dGMX58jBGjg/exoHkb34cvED_ID1bOGuKiNVSQDF-eB3sPZO_BlQu92MM5tAXQyn0NvlCMLT-sDlNv3lIrOQnab1kkHb3V6rwGJBh945dmL6vf7QfnYYq8MDDsdujKKkELcv_peOm9mfDRKZ4ctkde8f_Dn-XnsMbw/50yLp9S4XCp_fp-yx6sXHQPqLvIe_tcblMhm_iOCqvA",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/uDF_TfDhHuFYy0fA56rAtw/9EA-Wz5NxZetGwBv0QOe-70D9rB_t-uuC-VD0kdJj7uZPx840WHGObJttBAKMnJPU0oJUhiVztPI55G6s6_5HMNguuZL5IBvdfQQq9AG6eK1q-DGw4XYwhtiU0z4mDTFvaKqtonUe_Zma0c1Lk24BQ/pPgTyWABa8WvqYFV8l5NBBVnZ3fnH3BXb_OpDRs3L4M"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/4cq80BWS3J_wi05gGuDeDQ/zTa0R-cOhLQURToWRPX1vcezLSb_HYw4mbYf61xXkx3yRqqCu8m7WBpfdGXPeMIGJpJpWk9mk2rg09qU61z67rZXbG5gID4ihMM97dgI9DgjKOSInJsDYYo0HMKBcidivJkUEF_0UeQJ0wX2w31qtA/moUH99VGtf3FKyYtPkvrLFa8dp17RIkmcghiDtwUSl0"
                   },
                   "theme": {
                         "text": "#faf5f7",
@@ -1695,7 +1535,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/toppings",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/u_WBWQyA5ipOuHIqcfG_mQ/xRtBKyT_2Q-SzL-JEDZQ9lFKdNaK4G9GLCXQv-6oQpPodtlyAyhmcptrNNU1HrK1KXdlAUVYm0FNDZrxYpkHiW6cUgzrmlLMaLA8iVPHM7gr87m9yXxRlImkKrOz96Hw48Hrq6IhPx6_6XBRmiDkGA/hgkcNYcnThzaAypCxVRLvz8DwvQqEHUlk-UQSXNt-Xc",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/N1dgnZNcW6JoPW--PmTIAg/AyA2NvRWyjN2cHyPrsFsvlV2j8eaddikvFoZHUonJ-moRj44B_CFd5eiePGDHqFz-Rn4vhilAe6vN3C73RDuZXmJ1zRhKDCrDodaw50jzzs5042zOWinOA7TIjPmJQ7ZdvgEWp_8hwFDt6M1SLkbHQ/qaQbPYZn6YoltrUM2ADfVYuIhT6UcID6dYj9Q6no3Mk",
                   "background": {
                         "type": "color",
                         "color": "#b0d2ff",
@@ -1734,7 +1574,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/swirl",
                   "requirements": "Clubs only",
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/UPgmbrtGhe3xDt0tm5T-LQ/4mczQuvu_lweFZde0X5Nh7FUGAnsmiCvY8Vxsn8agz6LmPYRv4ckbSvMQLO3PGMsc-xNVsNXsno_Vh9-TOPDrdVFHiwPQkK_RGR6G9bQeBjmhiR7cu0aXTV6j-Z9_SQ2-YWrd5yu39HxkPkdjxudaQ/lf7CukugKeYf8T5ZLBbXQhNL0HZIq_X5Thj1Nt2ziH0",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/5qeC-yeY3htyM8jFTwVoLg/oEV5rG7pYoT5TdTZwbk8_OlO_bVg3Q0jXTU1aqlTnywkkRXi50Go_uDS8zDbOzP92sUq_lqSr4c2Zj1RGYrthgBiMFC-Z_EIhdS3bjM2zayPBgc7HupPNkKmZin5AL1Z6tjQqqVVLfJG_KNoQ-L6oA/GLumQUVlydYCqsfnf_kjqSxk61DOUSEpn9eaNeIEmn0",
                   "background": {
                         "type": "color",
                         "color": "#fee89d",
@@ -1773,7 +1613,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/bakebuild",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/bdB5fkBhjYi-kgj3wWiCcA/GWh9oMtUzZchAfT8lGrsqCFxOldRKMXsIcwYX6QqIns0GpJ3USmuW01db1VGcoBRsyXLP1gI5pYbRJBLCu0BBVxG0b5VrG7evQS0rRlxRngQBEg-DHMST5-IJEitti2K0ls0A1j5g5NHAJ-px9yPJw/nQQ-4KGT_rYLum8M09sx71dHabmZ-bVZRP0OD80I4hA",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/ZAYsfb0BUT180X3Sdp0Ssw/BT1qZjuig7OGKG3bcKJTBab_O4LRYoWYAoecTZRPaCAkXzrHvatSIqggYTAVfkxCKLLM0L1icu-8SgrIuU7VRrpSxvDgZY55cA86-DWLlS-XGUXjgdgZ7MDtIIj4Crgmd-tBrqoO9duD8q-sLlEM2Q/mR9NBxTIBvPlkPF5Gn9qWsmjYnU-CYH_XRLaMW2aM7A",
                   "background": {
                         "type": "color",
                         "color": "#A3CAD9",
@@ -1813,7 +1653,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/mc-modding",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/9n5JCpDxTp2pxjYmYb6-ow/FJLVlMCVyIK1SkcQJ_1ermABzrP7YRRcUDKj_P1ZK6zMwOlMRmDAjRILgvUNsFIa0DjKKcO6wiAm6Edq3kHRzciXOq8iN_NoS7asp18ksnEk83m38_JxQD-bpip3xFcvFDMr9GqMsjLGfLBHGBi-lw/p7ja16Pg58zmEsQxlp8q31-c2SJSFc-if0hk6gCLjso",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/WUAJL47Kbg3LDQ6a7a2Idw/XOmtGS-mnOVH3wdhKGfMUH7N2API6tQ49g4gaMzpngiyoO3DExF-sH-P9A_6R5UZEn60tHP-erIacPIKcpSQYanQDofhXB0ZZBYaFFnoRiXnI_yTBftSvxDDUfv0nItqVGXnDddRmqsfD6Bfg0sZig/1NZOcdqbcjocH9XvzsdnrmSd86KhsAbGoYxu7Fgspg4",
                   "background": {
                         "type": "color",
                         "color": "linear-gradient(to bottom right, #1e1f22, #000)",
@@ -1852,7 +1692,7 @@
                   "slackUrl": "https://hackclub.slack.com/channels/boba",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/OMu2dIDWBBEFYxQgxTLZEQ/MLK2Ln2_VcDmTuAj21JIShb5pihfbsXZsHXfDuWRiWSmH4vQHcq_EIteeBooUloPlc2HvnINKY-4AtUK-NvPFXm41J27371BEkBDjDAMpA9qsds7siV4T2oX0fusyaoawKOyqDNA97LhM9RRTKsn2g/fd_lWG2jrhBz5GHghXaJ7Ul2ReZCzupK39YgxPD83vA",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/ibM0ncFYj1rIsJ0BTWVrDA/KTewOaJ3AjzIYrMPjCetU0npcZHFkZtr0tVo86aNuhurs1aRrlCBBzlT3xYaQR2ezUOBMaXsEr0r8mucA_85Dn_le4VRwFPG1oQ4iaEqDDi_W-6CyuZAVzwvyYQkKdW_29pnEsnU_PqVxjmsOKjONA/Xb9Jw9ZPM06EvtXy-Gw1ZlVTbo6S83CzPbI4OIk9Fjw",
                   "background": {
                         "type": "color",
                         "color": "linear-gradient(to bottom right, #C76B0F, #A25404)",
@@ -1891,11 +1731,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/sprig",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/J8opL-G9jEWRiCppr9qlRA/XVLeDl2pjO_gPyHRwOj7negCVD-X3yWDWBY-OdeekmcUenS5ENaEb8Z4Dq5uZKEAr48C8J_q9XZlF72HW-d9-tQw0xi330sr8pLDqWqDwGoA1fLPwDATHpja9fT6_dmxiaxsbTOH9OiVoMpcv97XZQ/6dbiUKuH9usZAFevsJ3VEvhUp4QGtte3wjRTa2-tvoo",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/zYDbBgSeHp5fu8_NNlTN5Q/Axb9i82OdlyPqUx8VbzlmphhCAhPgDSmRz_a_riT5q_zgIswWDAKrgrGWbNDI1iwalliQBU07-P8JkZBWxf8GvxiUPuf7zFzlD23KCcgzEY9xfdcnGyGSYOpkeG6N_Dag6pRhi38KtZEpcYqkxwL_w/n9Gqr9n8rjf-vJIr0LwayZaPDYUG2y4o4rql-2aIPBY",
                   "background": {
                         "type": "image",
                         "color": "#030307",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1793844000000/T6DudJpa56hQnBpTeVaYhg/849DTiLBqiAvaYmZnou2ZEQaGM9UWOmcBOMBXGQANliuIabwXqOgnCFJp5drMe5qeg3uSMi83tWodWM04APDt9l4b_ME9NnoQPvameuDsCdr9msp6913ix0I-SRHGg_OxzEOvB-3iPlwXfCQayaP4Q/DZ2PBf4QVwaXQHeL8vNeYW4SlPypfzyxsVGKmM3bK58"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/hKYsTPqG5XnprG3jHX7h_w/-WiNd26cOVk2f_82lXAVKd4_6B7IFxPvQ1oOyaUicfkspoTw1y-rmK-gqtSfxSzqww9ykiheWxkMjuVV2oxPu2iaRlYIaNubfCk6PMplbBmaXU3hZNfkiFUScrzEyTieYZGle_3aFbzZuXYfptDbYA/dC0mx-tCvQQoYHhdoFXIwOl96Uxf3oFI5y7xxqbIraI"
                   },
                   "theme": {
                         "text": "#ffffff",
@@ -1913,7 +1753,7 @@
             }
       ],
       "meta": {
-            "count": 48,
-            "generatedAt": "2026-11-04T22:03:28.962Z"
+            "count": 44,
+            "generatedAt": "2026-11-10T16:49:08.525Z"
       }
 }
