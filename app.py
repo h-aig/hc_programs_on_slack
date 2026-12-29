@@ -142,7 +142,10 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                     l = l.replace("EVENT", event_object["slug"])
                     l = l.replace("END_DATE", event_object["endDate"])
                     l = l.replace("IMAGE_URL", f"{os.getenv("IMAGES_FOLDER_ROOT")}{event_object['slug']}/{event_object['slug']}_tile.webp") # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
-                    l = l.replace("DESCRIPTION", event_object["description"].replace("\n", "\\n"))
+                    if len(event_object["description"]) < 201:
+                        l = l.replace("DESCRIPTION", event_object["description"].replace("\n", "\\n"))
+                    else:
+                        l = l.replace("DESCRIPTION", "This description was too long! :(".replace("\n", "\\n"))
                     l = l.replace("SLACK_URL", event_object["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
                     l = l.replace("WEBSITE_URL", event_object["url"])
