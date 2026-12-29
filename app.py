@@ -1,4 +1,3 @@
-
 import os
 import subprocess
 import re
@@ -6,6 +5,8 @@ import json
 import urllib.request
 import requests
 import shutil
+
+from pathlib import Path
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
 from PIL import Image, ImageOps, UnidentifiedImageError
@@ -26,7 +27,15 @@ def downloadItem(directory, event, event_object, type):
         except FileExistsError:
             pass
 
-idcounter = 0
+idcounter = 0 # define variable for usage for each slack block having a unique id
+
+updated_ongoing_folders = set()
+
+ongoing_dir = Path("ongoing") # represent rel path ongoing as ongoing_dir
+current_ongoing_folders = { # if p = dir add folder name to set
+p.name for p in ongoing_dir.iterdir()
+if p.is_dir()
+}
 
 stati = ["upcoming", "ongoing", "ended"] # plural of status (this is not true)
 
@@ -82,6 +91,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
 
                 os.remove(f'{directory}/{event_object['slug']}_background.webp')
                 os.remove(f'{directory}/{event_object['slug']}_logo.webp')
+
             except (UnidentifiedImageError, OSError):
                 os.symlink('tile_fallback.webp', f'{directory}/{event_object['slug']}_tile.webp')
             finally:
@@ -137,6 +147,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                 ]
                 }'''
                 idcounter += 1
+                updated_ongoing_folders.add(event_object["slug"])
                 try:
                     l = l.replace("EVENT", event_object["slug"])
 
@@ -158,7 +169,12 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                     
                     finished = l + ",\n"
                     f.write(finished)
-                except Exception: pass    
+                except Exception: pass
+
+to_delete = current_ongoing_folders - updated_ongoing_folders
+for slug in to_delete: 
+    shutil.rmtree(ongoing_dir / slug)
+    print(f"deleted {slug}! it was not present in the latest (ongoing only for now!) event update.")
 
 event_storage.close() # close the file
 
