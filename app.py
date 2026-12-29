@@ -26,10 +26,10 @@ os.mkdir("ended")
 os.remove("blocks.json")
 with open("blocks.json", "w") as f: f.write("[") # create file and close when done
 
-def downloadItem(directory, event, item, type):
-    if item is not None:
+def downloadItem(directory, event, event_object, type):
+    if event_object is not None:
             picture_name = str(f"{directory}/{event}_{type}.webp")
-            urllib.request.urlretrieve(item, picture_name) # save as event-background.png or whatever
+            urllib.request.urlretrieve(event_object, picture_name) # save as event-background.png or whatever
     else:
         link_path = os.path.join(f'{directory}', f'{event}_{type}.webp') # build path where symlink will live
         target_path = os.path.relpath(f'{type}_fallback.webp', start=f'{directory}') # calculate correct path to fallback image
@@ -47,31 +47,31 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
     data = json.loads(r.text) # convert json data to python object
     
     # for each EVENT within a given stati (eg. for all upcoming events, then for all oncoming events... etc...)
-    for item in data["data"]:
-        directory = f"{stati[numbers]}/{item['slug']}"
+    for event_object in data["data"]:
+        directory = f"{stati[numbers]}/{event_object['slug']}"
         try:
             os.mkdir(directory)# make folder for each event to hold pictures and whatnot
         except FileExistsError:
             pass
         finally: 
-            downloadItem(directory, item['slug'], item['logoUrl'], "logo")
+            downloadItem(directory, event_object['slug'], event_object['logoUrl'], "logo")
             try:
-                image_url = item.get('background', {}.get('imageUrl'))
+                image_url = event_object.get('background', {}.get('imageUrl'))
                 if image_url:
-                    downloadItem(directory, item['slug'], item['background']['imageUrl'], "background")
+                    downloadItem(directory, event_object['slug'], event_object['background']['imageUrl'], "background")
                 else:
-                    link_path = os.path.join(f'{directory}', f'{item['slug']}_background.webp')
+                    link_path = os.path.join(f'{directory}', f'{event_object['slug']}_background.webp')
                     target_path = os.path.relpath(f'background_fallback.webp', start=f'{directory}')
                     try:
                         os.symlink(target_path, link_path)
                     except FileExistsError:
                         pass
             except KeyError:
-                os.symlink('background_fallback.webp', f'{directory}/{item['slug']}_background.webp')
+                os.symlink('background_fallback.webp', f'{directory}/{event_object['slug']}_background.webp')
         
         try:
-            tile_background = Image.open(f'{directory}/{item['slug']}_background.webp').convert("RGBA") # open image (background), .convert("RGBA") preserves transparrency
-            tile_logo = Image.open(f'{directory}/{item['slug']}_logo.webp').convert("RGBA") # open image (logo)
+            tile_background = Image.open(f'{directory}/{event_object['slug']}_background.webp').convert("RGBA") # open image (background), .convert("RGBA") preserves transparrency
+            tile_logo = Image.open(f'{directory}/{event_object['slug']}_logo.webp').convert("RGBA") # open image (logo)
             tile = tile_background.copy()
         
             logo_max_width = int(tile_background.width * 0.5) # logo can't be more than 50% of background 
@@ -82,11 +82,11 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
             y = (tile_background.height - tile_logo.height) // 2 # prepare to center logo horizontally
     
             tile.paste(tile_logo, (x, y), tile_logo) # paste logo on background, centered. adding ,tile_logo uses it as the transparrency mask to keep it transparrent.
-            tile.save(f'{directory}/{item['slug']}_tile.webp')
+            tile.save(f'{directory}/{event_object['slug']}_tile.webp')
         except (UnidentifiedImageError, OSError):
-            os.symlink('tile_fallback.webp', f'{directory}/{item['slug']}_tile.webp')
+            os.symlink('tile_fallback.webp', f'{directory}/{event_object['slug']}_tile.webp')
         finally:
-            print(f"{item['slug']} ({stati[numbers]}) resource download, completed!")
+            print(f"{event_object['slug']} ({stati[numbers]}) resource download, completed!")
     
         if numbers == 1: # TODO this is embarrassingly inefficient, especially the try/l.replace
             with open("blocks.json", "a") as f:
@@ -139,13 +139,13 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                 }'''
                 idcounter += 1
                 try:
-                    l = l.replace("EVENT", item["slug"])
-                    l = l.replace("END_DATE", item["endDate"])
-                    l = l.replace("IMAGE_URL", f"{os.getenv("IMAGES_FOLDER_ROOT")}{item['slug']}/{item['slug']}_tile.webp") # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
-                    l = l.replace("DESCRIPTION", item["description"].replace("\n", "\\n"))
-                    l = l.replace("SLACK_URL", item["slackUrl"])
+                    l = l.replace("EVENT", event_object["slug"])
+                    l = l.replace("END_DATE", event_object["endDate"])
+                    l = l.replace("IMAGE_URL", f"{os.getenv("IMAGES_FOLDER_ROOT")}{event_object['slug']}/{event_object['slug']}_tile.webp") # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
+                    l = l.replace("DESCRIPTION", event_object["description"].replace("\n", "\\n"))
+                    l = l.replace("SLACK_URL", event_object["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
-                    l = l.replace("WEBSITE_URL", item["url"])
+                    l = l.replace("WEBSITE_URL", event_object["url"])
                     
                     finished = l + ",\n"
                     f.write(finished)
@@ -176,7 +176,7 @@ view = {
     "blocks": blocks
 }
 
-subprocess.Popen(["tailscale", "funnel", "/home/h/things/hc_programs_on_slack/ongoing/"]) # run command in background
+subprocess.Popen(["tailscale", "funnel", "/home/h/things/making/hc_programs_on_slack/ongoing"]) # run command in background
 
 # initializes your app with your bot token and socket mode handler
 app = App(token=os.getenv("SLACK_BOT_TOKEN"))

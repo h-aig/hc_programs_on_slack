@@ -1,6 +1,49 @@
 {
       "data": [
             {
+                  "id": "reclaIUIaUNWRwOQB",
+                  "slug": "cocoa",
+                  "name": "Cocoa",
+                  "description": "Website jams across North America!",
+                  "url": "https://cocoa.hackclub.com",
+                  "status": "upcoming",
+                  "startDate": "2027-01-15",
+                  "endDate": "2027-01-16",
+                  "announcedAt": "2026-12-14T16:20:06.000Z",
+                  "format": "in-person",
+                  "inPerson": {
+                        "start": "2027-01-15",
+                        "end": "2027-01-16",
+                        "location": "Across the US and Canada"
+                  },
+                  "projectTypes": [
+                        "Websites"
+                  ],
+                  "slackChannel": "cocoa",
+                  "slackUrl": "https://hackclub.slack.com/channels/cocoa",
+                  "requirements": null,
+                  "pinned": false,
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798531200000/QMWQBDU-TdMOBxSrVvHoRQ/uitnVK9pD4zlxV8EakJCbaFXjTtcMrR25L8b27KW_oIh_9tDoanYhlORFu2s3MNGsSQXyjWkHFADEVV8N3BejMMBTbfxQom4ZKPnmKx3T8p3AApiG6FepLkiV-YYw1McsFQ9j4ydc-AtF0F2udCTXw/Ed9nzFXK7t-9LAnih1gtkiI2sSkG1OdcyHxZMuH5idU",
+                  "background": {
+                        "type": "image",
+                        "color": "#ffffff",
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798531200000/b3Z9YElk7rOqi7_bT8nZRQ/9Afcu1BP0jy1sPVGFNoe5r--uH8Z4YVu3QUoA_HvfnCrdI6Ck6SuYxvqe6XIIeTzPMZj3sY9BNM-dTSz-xGj3tbJvScsbiSgsRF56VaPBH6XkJP-cR-7vimOt9Fnj3uJqRpszyWQIJOVJd8eZKBw6Q/J6PcKutmWi0hlxxtxjSsS410rUdajz-wkiQ5vNd_i18"
+                  },
+                  "theme": {
+                        "text": "#5a3c31",
+                        "textShadow": false,
+                        "accent": "#ec3750",
+                        "logoSize": 120,
+                        "button": {
+                              "color": "#f0a4ba",
+                              "textColor": "#ffffff",
+                              "borderRadius": 44,
+                              "borderWidth": 4,
+                              "borderColor": "#ad6d80"
+                        }
+                  }
+            },
+            {
                   "id": "recwCVkYneF7oU9Ae",
                   "slug": "wonders",
                   "name": "Wonders",
@@ -22,47 +65,69 @@
                   "theme": null
             },
             {
-                  "id": "recnAjWy3fDFaWxzz",
-                  "slug": "shredder",
-                  "name": "Shredder",
-                  "description": "Make Rhythm Games, Play Rhythm Games",
-                  "url": "https://shredder.hackclub.com/",
+                  "id": "recRHaIUOkJ5fOg6T",
+                  "slug": "waypoint",
+                  "name": "Waypoint",
+                  "description": "Design a robot and get the parts to build it!",
+                  "url": "https://waypoint.hackclub.com/",
                   "status": "upcoming",
-                  "startDate": "2026-11-16",
-                  "endDate": "2027-03-31",
-                  "announcedAt": "2026-10-22T00:21:52.000Z",
-                  "format": "online",
+                  "startDate": "2027-01-01",
+                  "endDate": "2027-04-01",
+                  "announcedAt": "2026-12-17T22:36:56.000Z",
+                  "format": null,
                   "inPerson": null,
                   "projectTypes": [
-                        "Gamedev"
+                        "Electronics",
+                        "CAD"
                   ],
-                  "slackChannel": "shredder",
-                  "slackUrl": "https://hackclub.slack.com/channels/shredder",
+                  "slackChannel": "waypoint",
+                  "slackUrl": "https://hackclub.slack.com/channels/waypoint",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/akjw_xKbRFStJzZ40Q0CNA/mP81L2jdt-EcV7ki76yNN3d2GK0DZLsKKEjD5Jfe1pya3EF1so5Uq_Pm-bOLd51-X0Qp8UY02kRVTgIkO3h51g_3RjQii3tXutMKoWhqmc8vZn62Eunp4N1N8EbFEd0PgPbzMAuWVhvutzAB7lB15A/N2VPa5lYcVqmRIZaPUp1KDI6iUFFUSeq3LWG2JI7bag",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798531200000/Y86ZWI84chT-uVxC3pmY8w/_Mqx1stRAVkKtMVTfvA41SSTu_XkWeE5VzQ2JKUSyytsQUHxpvhYYya_QQH2ySvKs9DwWaN54WLd4RZdjUCxHpK32mOKVRh7iPq6pApvzEx-xOK2r6MGM0Dcxr6Tpd5DJ9o9jY_oFbgFVakr1WOUBA/ziYvyDS0YHrx2_e22OPGFALRooFvMb6OKlwIyEy-I9E",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/59/59/1794340800000/JQattbz7DgJomsYMpCi9xQ/Ev6X_tfu75kVIEb6twcA-XiesetYzxKdRc-WS9twgRLnLaI8CZF0o0pLqCChZafcvF6a0JkT_Nj5Hy4qpML4eHKvbOEngSW_PGANArIZ7lVBrFAx8Yyx_Et-QoJQ4Od9UHyZI7fGiCqxJruWnKV0CA/UTLDYrLhSmzczIXu7HF5jc5o7HOD7NbWK2hjwlmJc0Q"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798531200000/XrjeIcbhLcwdJYy_YLWAZA/5BajNOMbmfRgrZOc6O254HrU8Kkp52G20eylwLeX71WMn9ehWVxTxaHKEC0BNHQ9RzdjZ7S415L1wKC8ZcmEBxvxIsYLjDZDVT9RFtIECVNOE8ZSozMXkD748k6CN7XMlyQbnFqRe29Mgy3LBgUROg/Wpd2mk9Cjl2dQQVQgyHQTvblalN5T2zTP79AwWfz8eM"
                   },
                   "theme": {
-                        "text": "var(--foreground)",
+                        "text": "#f2e5b7",
                         "textShadow": true,
-                        "accent": "#DD1440",
+                        "accent": "#c81b23",
                         "logoSize": 120,
                         "button": {
-                              "color": "#DD1440",
-                              "textColor": "#ffffff",
-                              "borderRadius": 44,
+                              "color": "#f2e5b7",
+                              "textColor": "#000000",
+                              "borderRadius": 20,
                               "borderWidth": 0,
                               "borderColor": "#17171d"
                         }
                   }
+            },
+            {
+                  "id": "rec0y0Omhauxkex9Z",
+                  "slug": "prize-pool",
+                  "name": "Prize Pool",
+                  "description": null,
+                  "url": "https://prizepool.hackclub.com",
+                  "status": "upcoming",
+                  "startDate": "2027-01-01",
+                  "endDate": "2027-03-31",
+                  "announcedAt": "2026-12-23T07:39:08.000Z",
+                  "format": null,
+                  "inPerson": null,
+                  "projectTypes": [],
+                  "slackChannel": null,
+                  "slackUrl": null,
+                  "requirements": null,
+                  "pinned": false,
+                  "logoUrl": null,
+                  "background": null,
+                  "theme": null
             }
       ],
       "meta": {
-            "count": 2,
-            "generatedAt": "2026-11-10T16:49:05.883Z"
+            "count": 4,
+            "generatedAt": "2026-12-29T05:22:30.407Z"
       }
 }

@@ -1,5 +1,522 @@
 [{
                 "type": "card",
+                "block_id": "tailon",
+                "title": {
+                "type": "mrkdwn",
+                "text": "tailon",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-01-31",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/tailon/tailon_tile.webp",
+                "alt_text": "tailon logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "🐾 Make animal themed websites, apps, and projects... get animal themed prizes!",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/tailon"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "2",
+                "url": "https://tailon.hackclub.com/?utm_source=hackclub.com/programs"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "uplink",
+                "title": {
+                "type": "mrkdwn",
+                "text": "uplink",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-03-28",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/uplink/uplink_tile.webp",
+                "alt_text": "uplink logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Learn to build real hardware projects, then join us at one of six hardware hackathons across the US!\n\n",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/uplink"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "3",
+                "url": "https://uplink.hackclub.com?source=programs"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "voyage",
+                "title": {
+                "type": "mrkdwn",
+                "text": "voyage",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-03-07",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/voyage/voyage_tile.webp",
+                "alt_text": "voyage logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Explore Treasure Island with friends, join campaigns, and win prizes!",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/voyage"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "8",
+                "url": "https://voyage.hackclub.com?utm_source=hcprograms"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "relive",
+                "title": {
+                "type": "mrkdwn",
+                "text": "relive",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2026-12-31",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/relive/relive_tile.webp",
+                "alt_text": "relive logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "ship 1 hour, keep the stream going (and make me come to your city)!\n",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/relive"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "9",
+                "url": "https://relive.hackclub.com"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "cupid",
+                "title": {
+                "type": "mrkdwn",
+                "text": "cupid",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-02-05",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/cupid/cupid_tile.webp",
+                "alt_text": "cupid logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Build LÖVE games in our web editor, get prizes!",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/cupid"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "10",
+                "url": "https://cupid.hackclub.com?ref=programs-page"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "disposition",
+                "title": {
+                "type": "mrkdwn",
+                "text": "disposition",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-01-17",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/disposition/disposition_tile.webp",
+                "alt_text": "disposition logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "A physical media based ysws.",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/disposition"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "11",
+                "url": "https://disposition.hackclub.com/"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "battletown",
+                "title": {
+                "type": "mrkdwn",
+                "text": "battletown",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2026-12-31",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/battletown/battletown_tile.webp",
+                "alt_text": "battletown logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Make projects\nFight bosses\nGet loot",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/battletown"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "12",
+                "url": "https://battletown.hackclub.com"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "tty",
+                "title": {
+                "type": "mrkdwn",
+                "text": "tty",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-01-10",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/tty/tty_tile.webp",
+                "alt_text": "tty logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Ship terminal apps, get awesome prizes.\nBest rates in Hack Club to boot!",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/tty"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "13",
+                "url": "https://tty.hackclub.com/?utm_source=hackclub.com/programs"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "fellows",
+                "title": {
+                "type": "mrkdwn",
+                "text": "fellows",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-02-28",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/fellows/fellows_tile.webp",
+                "alt_text": "fellows logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "spend 9 weeks building and getting users, then pitch to real VCs in San Francisco",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/fellows-fund"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "14",
+                "url": "https://fellows.hackclub.com"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "bashed",
+                "title": {
+                "type": "mrkdwn",
+                "text": "bashed",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-02-28",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/bashed/bashed_tile.webp",
+                "alt_text": "bashed logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "write shell scripts, conquer challenges, get awesome loot!",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/bashed"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "18",
+                "url": "https://bashed.hackclub.com"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "shredder",
+                "title": {
+                "type": "mrkdwn",
+                "text": "shredder",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-03-31",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/shredder/shredder_tile.webp",
+                "alt_text": "shredder logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "Make Rhythm Games, Play Rhythm Games",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/shredder"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "19",
+                "url": "https://shredder.hackclub.com/"
+                }
+                ]
+                },
+{
+                "type": "card",
                 "block_id": "crossroads",
                 "title": {
                 "type": "mrkdwn",
@@ -18,7 +535,7 @@
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "6 cities, 5 days, 30 teens.\na life-changing journey across Europe by train.  Earn stamps you can spend on your event ticket and prizes like laptops, and 3D printers. We'll wait for you at the station...",
+                "text": "6 cities, 5 days, 30 teens.\na life-changing journey across Europe by train.  Earn stamps you can spend on your event ticket and prizes like laptops, and 3D printers. We'll wait for you at the ",
                 "verbatim": false
                 },
                 "actions": [
@@ -40,32 +557,32 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "1",
-                "url": "https://crossroads.hackclub.com"
+                "action_id": "20",
+                "url": "https://crossroads.hackclub.com/?utm_source=hackclub.com/programs"
                 }
                 ]
                 },
 {
                 "type": "card",
-                "block_id": "player-two",
+                "block_id": "hacklet",
                 "title": {
                 "type": "mrkdwn",
-                "text": "player-two",
+                "text": "hacklet",
                 "verbatim": false
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-13",
+                "text": "Ends 2027-02-01",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/player-two/player-two_tile.webp",
-                "alt_text": "player-two logo"
+                "image_url": "https://xps.tail8d9759.ts.net/hacklet/hacklet_tile.webp",
+                "alt_text": "hacklet logo"
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "Teach a model to play, get video games to play with your friends!\n\n",
+                "text": "Build a creative JavaScript bookmarklet in two hours and earn $10 for a domain!",
                 "verbatim": false
                 },
                 "actions": [
@@ -77,7 +594,7 @@
                 "emoji": false
                 },
                 "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/player-two"
+                "url": "https://hackclub.slack.com/channels/hacklet"
                 },
                 {
                 "type": "button",
@@ -87,8 +604,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "2",
-                "url": "https://playertwo.hackclub.com/?ref=programs-page"
+                "action_id": "21",
+                "url": "https://hacklet.hackclub.com"
                 }
                 ]
                 },
@@ -134,337 +651,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "3",
+                "action_id": "23",
                 "url": "https://torque.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "trmnt",
-                "title": {
-                "type": "mrkdwn",
-                "text": "trmnt",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-18",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/trmnt/trmnt_tile.webp",
-                "alt_text": "trmnt logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Build a project for the TRMNL ecosystem, get devices and licenses!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/trmnt"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "4",
-                "url": "https://trmnt.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "contd",
-                "title": {
-                "type": "mrkdwn",
-                "text": "contd",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-12-01",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/contd/contd_tile.webp",
-                "alt_text": "contd logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "continue someone else's program",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/contd"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "5",
-                "url": "https://contd.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "texel",
-                "title": {
-                "type": "mrkdwn",
-                "text": "texel",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-14",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/texel/texel_tile.webp",
-                "alt_text": "texel logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Learn, share, and publish a 3d game - get games, consoles, IEMs, and more!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/texel"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "6",
-                "url": "https://texel.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "fallen",
-                "title": {
-                "type": "mrkdwn",
-                "text": "fallen",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-12-14",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/fallen/fallen_tile.webp",
-                "alt_text": "fallen logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Build your dream  hardware project for free, present it in Shenzhen, China.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/fallen"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "7",
-                "url": "https://fallen.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "8-pin-grant",
-                "title": {
-                "type": "mrkdwn",
-                "text": "8-pin-grant",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-20",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/8-pin-grant/8-pin-grant_tile.webp",
-                "alt_text": "8-pin-grant logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Design a custom circuit board with an 8-pin microcontroller and get it fabricated!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/8-pin-grant"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "8",
-                "url": "https://8-pin-grant.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "grandma",
-                "title": {
-                "type": "mrkdwn",
-                "text": "grandma",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-30",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/grandma/grandma_tile.webp",
-                "alt_text": "grandma logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Nitpicky Grandma has impossible demands. You ship the project anyway. She pays in cookies.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/grandma"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "9",
-                "url": "https://grandma.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "cubed",
-                "title": {
-                "type": "mrkdwn",
-                "text": "cubed",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-20",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/cubed/cubed_tile.webp",
-                "alt_text": "cubed logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Ship a science related project, get science stuff.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/cubed-ysws"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "10",
-                "url": "https://cubed.hackclub.com/"
                 }
                 ]
                 },
@@ -478,7 +666,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-30",
+                "text": "Ends 2027-01-07",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -510,7 +698,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "11",
+                "action_id": "24",
                 "url": "https://embassy.hackclub.com"
                 }
                 ]
@@ -525,7 +713,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-20",
+                "text": "Ends 2027-01-01",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -557,32 +745,32 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "12",
+                "action_id": "25",
                 "url": "https://mipmap.hackclub.com"
                 }
                 ]
                 },
 {
                 "type": "card",
-                "block_id": "paper-clip",
+                "block_id": "taiyaki",
                 "title": {
                 "type": "mrkdwn",
-                "text": "paper-clip",
+                "text": "taiyaki",
                 "verbatim": false
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-14",
+                "text": "Ends 2027-02-27",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/paper-clip/paper-clip_tile.webp",
-                "alt_text": "paper-clip logo"
+                "image_url": "https://xps.tail8d9759.ts.net/taiyaki/taiyaki_tile.webp",
+                "alt_text": "taiyaki logo"
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "Draw your own Assets, get Art Supplies!",
+                "text": "gamedev for 75 hours & we'll take ya to japan :D",
                 "verbatim": false
                 },
                 "actions": [
@@ -594,7 +782,7 @@
                 "emoji": false
                 },
                 "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/paper-clip"
+                "url": "https://hackclub.slack.com/channels/taiyaki"
                 },
                 {
                 "type": "button",
@@ -604,102 +792,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "14",
-                "url": "https://paperclip.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "half-life",
-                "title": {
-                "type": "mrkdwn",
-                "text": "half-life",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-12-14",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/half-life/half-life_tile.webp",
-                "alt_text": "half-life logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "become a hardware expert in 10 weeks, get a 3D printer",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/half-life"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "15",
-                "url": "https://halflife.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "goship",
-                "title": {
-                "type": "mrkdwn",
-                "text": "goship",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2027-01-08",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/goship/goship_tile.webp",
-                "alt_text": "goship logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "ship a Go Project, get a gopher plushie",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/go-ship"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "16",
-                "url": "https://goship.hackclub.com/"
+                "action_id": "26",
+                "url": "https://taiyaki.hackclub.com"
                 }
                 ]
                 },
@@ -745,32 +839,32 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "17",
+                "action_id": "27",
                 "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
                 }
                 ]
                 },
 {
                 "type": "card",
-                "block_id": "asic",
+                "block_id": "storyboard-v3",
                 "title": {
                 "type": "mrkdwn",
-                "text": "asic",
+                "text": "storyboard-v3",
                 "verbatim": false
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-30",
+                "text": "Ends 2027-02-28",
                 "verbatim": false
                 },
                 "hero_image": {
                 "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/asic/asic_tile.webp",
-                "alt_text": "asic logo"
+                "image_url": "https://xps.tail8d9759.ts.net/storyboard-v3/storyboard-v3_tile.webp",
+                "alt_text": "storyboard-v3 logo"
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "Design a chip, we'll manufacture it  and send you tools to test it. ",
+                "text": "Work  on a visual novel, get prizes! ★.+*",
                 "verbatim": false
                 },
                 "actions": [
@@ -782,7 +876,7 @@
                 "emoji": false
                 },
                 "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/asic"
+                "url": "https://hackclub.slack.com/channels/storyboard"
                 },
                 {
                 "type": "button",
@@ -792,8 +886,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "18",
-                "url": "https://asic.hackclub.com/"
+                "action_id": "28",
+                "url": "https://storyboard.hackclub.com"
                 }
                 ]
                 },
@@ -839,102 +933,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "19",
+                "action_id": "29",
                 "url": "https://terra.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "genesis-reborn",
-                "title": {
-                "type": "mrkdwn",
-                "text": "genesis-reborn",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-12-16",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/genesis-reborn/genesis-reborn_tile.webp",
-                "alt_text": "genesis-reborn logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Make an operating system from scratch, get compute to run it on!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/genesis-ysws"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "20",
-                "url": "https://genesis.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "atlantis",
-                "title": {
-                "type": "mrkdwn",
-                "text": "atlantis",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-16",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/atlantis/atlantis_tile.webp",
-                "alt_text": "atlantis logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Ship 5 hours of CAD each week and get a 3D printer!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/atlantis"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "22",
-                "url": "https://atlantis.hackclub.com"
                 }
                 ]
                 },
@@ -948,7 +948,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-11-27",
+                "text": "Ends 2027-01-01",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -958,7 +958,7 @@
                 },
                 "body": {
                 "type": "mrkdwn",
-                "text": "EARN YOUR WAY TO IRELAND THIS\nDECEMBER\nOVERNIGHT HACKETHON 4TH-6TH",
+                "text": "Build whatever you want and track the time you spend making it. Your hours unlock grants for real gear, or a travel grant to our in-person hackathon in Galway, Dec 4 to 6.",
                 "verbatim": false
                 },
                 "actions": [
@@ -980,243 +980,8 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "23",
-                "url": "https://expedition.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "snowglobe",
-                "title": {
-                "type": "mrkdwn",
-                "text": "snowglobe",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-22",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/snowglobe/snowglobe_tile.webp",
-                "alt_text": "snowglobe logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Code 50 hours and go to San Francisco for the largest all girls hackathon!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/snowglobe"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "25",
-                "url": "https://snowglobe.hackclub.com/"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "hackrail",
-                "title": {
-                "type": "mrkdwn",
-                "text": "hackrail",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-30",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/hackrail/hackrail_tile.webp",
-                "alt_text": "hackrail logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Ship projects that use open train data, get train passes and tickets!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/hackrail"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "26",
-                "url": "https://rail.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "thirdspace",
-                "title": {
-                "type": "mrkdwn",
-                "text": "thirdspace",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-20",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/thirdspace/thirdspace_tile.webp",
-                "alt_text": "thirdspace logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "code with your friends. we upgrade your tech.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/third-space"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "27",
-                "url": "https://thirdspace.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "haven",
-                "title": {
-                "type": "mrkdwn",
-                "text": "haven",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-15",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/haven/haven_tile.webp",
-                "alt_text": "haven logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "A worldwide game jam happening in 250+ cities on\nNovember 14th & 15th. Learn to make games from scratch - no experience needed. Find an event in your city!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/haven"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "28",
-                "url": "https://haven.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
-                "block_id": "pixl",
-                "title": {
-                "type": "mrkdwn",
-                "text": "pixl",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends 2026-11-20",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/pixl/pixl_tile.webp",
-                "alt_text": "pixl logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Create hardware and software sidequests in an open world, earn unique prizes along the way!",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/pixl"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
                 "action_id": "30",
-                "url": "https://pixl.hackclub.com/"
+                "url": "https://expedition.hackclub.com"
                 }
                 ]
                 },
@@ -1262,7 +1027,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "31",
+                "action_id": "34",
                 "url": "https://forge.hackclub.com"
                 }
                 ]
@@ -1309,7 +1074,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "32",
+                "action_id": "35",
                 "url": "https://coral.hackclub.com?ref=programs"
                 }
                 ]
@@ -1324,7 +1089,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends 2027-03-01",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1356,8 +1121,55 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "34",
+                "action_id": "37",
                 "url": "https://phantom.hackclub.com"
+                }
+                ]
+                },
+{
+                "type": "card",
+                "block_id": "jame-gam",
+                "title": {
+                "type": "mrkdwn",
+                "text": "jame-gam",
+                "verbatim": false
+                },
+                "subtitle": {
+                "type": "mrkdwn",
+                "text": "Ends 2027-01-31",
+                "verbatim": false
+                },
+                "hero_image": {
+                "type": "image",
+                "image_url": "https://xps.tail8d9759.ts.net/jame-gam/jame-gam_tile.webp",
+                "alt_text": "jame-gam logo"
+                },
+                "body": {
+                "type": "mrkdwn",
+                "text": "a community of teenagers who enter game jams together. build a game, get prizes.",
+                "verbatim": false
+                },
+                "actions": [
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+                "text": "Go To Channel",
+                "emoji": false
+                },
+                "action_id": "ID",
+                "url": "https://hackclub.slack.com/channels/jame-gam"
+                },
+                {
+                "type": "button",
+                "text": {
+                "type": "plain_text",
+               "text": "Start Now",
+                "emoji": false
+                },
+                "style": "primary",
+                "action_id": "39",
+                "url": "https://jamegam.hackclub.com"
                 }
                 ]
                 },
@@ -1403,7 +1215,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "36",
+                "action_id": "40",
                 "url": "https://flavorless.hackclub.com"
                 }
                 ]
@@ -1450,7 +1262,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "42",
+                "action_id": "45",
                 "url": "https://hackcraft.hackclub.com"
                 }
                 ]
