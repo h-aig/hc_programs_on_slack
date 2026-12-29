@@ -79,6 +79,9 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
         
                 tile.paste(tile_logo, (x, y), tile_logo) # paste logo on background, centered. adding ,tile_logo uses it as the transparrency mask to keep it transparrent.
                 tile.save(f'{directory}/{event_object['slug']}_tile.webp')
+
+                os.remove(f'{directory}/{event_object['slug']}_background.webp')
+                os.remove(f'{directory}/{event_object['slug']}_logo.webp')
             except (UnidentifiedImageError, OSError):
                 os.symlink('tile_fallback.webp', f'{directory}/{event_object['slug']}_tile.webp')
             finally:
