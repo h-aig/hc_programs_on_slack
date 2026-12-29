@@ -12,20 +12,6 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 from dotenv import load_dotenv, dotenv_values
 load_dotenv()
 
-idcounter = 0
-
-stati = ["upcoming", "ongoing", "ended"] # plural of status (this is not true)
-shutil.rmtree("upcoming")
-shutil.rmtree("ongoing")
-shutil.rmtree("ended")
-
-os.mkdir("upcoming")
-os.mkdir("ongoing")
-os.mkdir("ended")
-
-os.remove("blocks.json")
-with open("blocks.json", "w") as f: f.write("[") # create file and close when done
-
 def downloadItem(directory, event, event_object, type):
     if event_object is not None:
             picture_name = str(f"{directory}/{event}_{type}.webp")
@@ -38,6 +24,15 @@ def downloadItem(directory, event, event_object, type):
         except FileExistsError:
             pass
 
+idcounter = 0
+
+stati = ["upcoming", "ongoing", "ended"] # plural of status (this is not true)
+
+os.remove("blocks.json")
+with open("blocks.json", "w") as f: f.write("[") # create file and close when done
+
+
+
 for numbers in range(len(stati)): # for all possible stati... it will dump into three seperate folders, convenient!
     payload = {'status': stati[numbers]}
     r = requests.get('https://hackclub.com/api/v1/events', params=payload) # get list of all hack club events
@@ -49,11 +44,12 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
     # for each EVENT within a given stati (eg. for all upcoming events, then for all oncoming events... etc...)
     for event_object in data["data"]:
         directory = f"{stati[numbers]}/{event_object['slug']}"
-        try:
-            os.mkdir(directory)# make folder for each event to hold pictures and whatnot
-        except FileExistsError:
-            pass
-        finally: 
+
+        if os.path.isdir(directory):
+            print(f"{event_object['slug']} ({stati[numbers]}) already exists! No new download made :)")
+        else:
+            os.makedirs(directory, exist_ok=True)# make folder for each event to hold pictures and whatnot. if exists, do nothing
+
             downloadItem(directory, event_object['slug'], event_object['logoUrl'], "logo")
             try:
                 image_url = event_object.get('background', {}.get('imageUrl'))
@@ -68,26 +64,26 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                         pass
             except KeyError:
                 os.symlink('background_fallback.webp', f'{directory}/{event_object['slug']}_background.webp')
-        
-        try:
-            tile_background = Image.open(f'{directory}/{event_object['slug']}_background.webp').convert("RGBA") # open image (background), .convert("RGBA") preserves transparrency
-            tile_logo = Image.open(f'{directory}/{event_object['slug']}_logo.webp').convert("RGBA") # open image (logo)
-            tile = tile_background.copy()
-        
-            logo_max_width = int(tile_background.width * 0.5) # logo can't be more than 50% of background 
-            logo_max_height = int(tile_background.height * 0.5) 
-            tile_logo = ImageOps.contain(tile_logo, (logo_max_width, logo_max_height)) # resize according to above
+            
+            try:
+                tile_background = Image.open(f'{directory}/{event_object['slug']}_background.webp').convert("RGBA") # open image (background), .convert("RGBA") preserves transparrency
+                tile_logo = Image.open(f'{directory}/{event_object['slug']}_logo.webp').convert("RGBA") # open image (logo)
+                tile = tile_background.copy()
+            
+                logo_max_width = int(tile_background.width * 0.5) # logo can't be more than 50% of background 
+                logo_max_height = int(tile_background.height * 0.5) 
+                tile_logo = ImageOps.contain(tile_logo, (logo_max_width, logo_max_height)) # resize according to above
 
-            x = (tile_background.width - tile_logo.width) // 2 # prepare to center logo horizontally
-            y = (tile_background.height - tile_logo.height) // 2 # prepare to center logo horizontally
-    
-            tile.paste(tile_logo, (x, y), tile_logo) # paste logo on background, centered. adding ,tile_logo uses it as the transparrency mask to keep it transparrent.
-            tile.save(f'{directory}/{event_object['slug']}_tile.webp')
-        except (UnidentifiedImageError, OSError):
-            os.symlink('tile_fallback.webp', f'{directory}/{event_object['slug']}_tile.webp')
-        finally:
-            print(f"{event_object['slug']} ({stati[numbers]}) resource download, completed!")
-    
+                x = (tile_background.width - tile_logo.width) // 2 # prepare to center logo horizontally
+                y = (tile_background.height - tile_logo.height) // 2 # prepare to center logo horizontally
+        
+                tile.paste(tile_logo, (x, y), tile_logo) # paste logo on background, centered. adding ,tile_logo uses it as the transparrency mask to keep it transparrent.
+                tile.save(f'{directory}/{event_object['slug']}_tile.webp')
+            except (UnidentifiedImageError, OSError):
+                os.symlink('tile_fallback.webp', f'{directory}/{event_object['slug']}_tile.webp')
+            finally:
+                print(f"{event_object['slug']} ({stati[numbers]}) resource download, completed!")
+        
         if numbers == 1: # TODO this is embarrassingly inefficient, especially the try/l.replace
             with open("blocks.json", "a") as f:
                 l = '''{
