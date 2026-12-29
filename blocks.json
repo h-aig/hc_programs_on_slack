@@ -8,7 +8,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-31",
+                "text": "Ends in a month (2027-01-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -55,7 +55,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-03-28",
+                "text": "Ends in 3 months (2027-03-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -102,7 +102,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-03-07",
+                "text": "Ends in 2 months (2027-03-07)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -149,7 +149,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-12-31",
+                "text": "Ends in 2 days (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -196,7 +196,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-05",
+                "text": "Ends in a month (2027-02-05)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -243,7 +243,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-17",
+                "text": "Ends in a month (2027-01-17)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -290,7 +290,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-12-31",
+                "text": "Ends in 2 days (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -337,7 +337,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-10",
+                "text": "Ends in 12 days (2027-01-10)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -384,7 +384,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends in 2 months (2027-02-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -431,7 +431,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends in 2 months (2027-02-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -478,7 +478,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-03-31",
+                "text": "Ends in 3 months (2027-03-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -525,7 +525,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends in 2 months (2027-02-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -572,7 +572,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-01",
+                "text": "Ends in a month (2027-02-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -619,7 +619,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-12-30",
+                "text": "Ends in a day (2026-12-30)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -666,7 +666,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-07",
+                "text": "Ends in 9 days (2027-01-07)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -713,7 +713,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-01",
+                "text": "Ends in 3 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -760,7 +760,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-27",
+                "text": "Ends in 2 months (2027-02-27)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -807,7 +807,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-12-31",
+                "text": "Ends in 2 days (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -854,7 +854,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends in 2 months (2027-02-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -901,7 +901,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-10",
+                "text": "Ends in 12 days (2027-01-10)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -948,7 +948,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-01",
+                "text": "Ends in 3 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -995,7 +995,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-01",
+                "text": "Ends in 3 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1042,7 +1042,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-02-28",
+                "text": "Ends in 2 months (2027-02-28)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1089,7 +1089,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-03-01",
+                "text": "Ends in 2 months (2027-03-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1136,7 +1136,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-01-31",
+                "text": "Ends in a month (2027-01-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1183,7 +1183,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2027-07-02",
+                "text": "Ends in 6 months (2027-07-02)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1230,7 +1230,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends 2026-12-31",
+                "text": "Ends in 2 days (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {

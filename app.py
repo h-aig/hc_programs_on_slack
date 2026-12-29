@@ -9,6 +9,8 @@ import shutil
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
 from PIL import Image, ImageOps, UnidentifiedImageError
+from datetime import date
+from humanize import naturaldelta
 from dotenv import load_dotenv, dotenv_values
 load_dotenv()
 
@@ -30,7 +32,6 @@ stati = ["upcoming", "ongoing", "ended"] # plural of status (this is not true)
 
 os.remove("blocks.json")
 with open("blocks.json", "w") as f: f.write("[") # create file and close when done
-
 
 for numbers in range(len(stati)): # for all possible stati... it will dump into three seperate folders, convenient!
     payload = {'status': stati[numbers]}
@@ -95,7 +96,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends END_DATE",
+                "text": "END_STRING",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -135,7 +136,14 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                 idcounter += 1
                 try:
                     l = l.replace("EVENT", event_object["slug"])
-                    l = l.replace("END_DATE", event_object["endDate"])
+
+                    year, month, day = map(int, event_object["endDate"].split("-")) # apply int, split into individual vars
+                    end_date = date(year, month, day) # create date object out of them
+                    today = date.today() # ...
+                    difference = end_date - today
+                    end_string = f"Ends in {naturaldelta(difference)} ({end_date})"
+
+                    l = l.replace("END_STRING", end_string)
                     l = l.replace("IMAGE_URL", f"{os.getenv("IMAGES_FOLDER_ROOT")}{event_object['slug']}/{event_object['slug']}_tile.webp") # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
                     if len(event_object["description"]) < 201:
                         l = l.replace("DESCRIPTION", event_object["description"].replace("\n", "\\n"))
@@ -149,11 +157,7 @@ for numbers in range(len(stati)): # for all possible stati... it will dump into 
                     f.write(finished)
                 except Exception: pass    
 
-
-            
-
-
-    event_storage.close() # close the file
+event_storage.close() # close the file
 
 with open("blocks.json", "a") as f: f.write("]")
 
