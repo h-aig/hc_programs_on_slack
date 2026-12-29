@@ -4,4 +4,19 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "certifi==2026.10.23",
+    "charset-normalizer==3.5.2",
+    "humanize==4.17.0",
+    "idna==3.20",
+    "pillow==13.0.0",
+    "pip",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+    "slack-bolt==1.30.0",
+    "slack-sdk==3.45.0",
+    "urllib3==2.8.0",
+]
+
+[tool.uv.sources]
+pip = { url = "https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl" }
