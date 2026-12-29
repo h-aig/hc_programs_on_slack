@@ -32,7 +32,6 @@ os.remove("blocks.json")
 with open("blocks.json", "w") as f: f.write("[") # create file and close when done
 
 
-
 for numbers in range(len(stati)): # for all possible stati... it will dump into three seperate folders, convenient!
     payload = {'status': stati[numbers]}
     r = requests.get('https://hackclub.com/api/v1/events', params=payload) # get list of all hack club events
