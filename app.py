@@ -6,6 +6,7 @@ import urllib.request
 import requests
 import shutil
 
+from urllib.request import urlopen
 from pathlib import Path
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
@@ -41,6 +42,8 @@ stati = ["upcoming", "ongoing", "ended"] # plural of status (this is not true)
 
 os.remove("blocks.json")
 with open("blocks.json", "w") as f: f.write("[") # create file and close when done
+
+
 
 for numbers in range(len(stati)): # for all possible stati... it will dump into three seperate folders, convenient!
     payload = {'status': stati[numbers]}
@@ -178,6 +181,8 @@ for slug in to_delete:
 
 event_storage.close() # close the file
 
+
+
 with open("blocks.json", "a") as f: f.write("]")
 
 # delete the comma before the last ] which causes an error because json expects another value
@@ -203,10 +208,27 @@ subprocess.Popen(["tailscale", "funnel", f"{os.getenv("ONGOING_IMAGES_ROOT")}"])
 app = App(token=os.getenv("SLACK_BOT_TOKEN"))
 
 @app.command("/programs")
-def handle_some_command(ack, body, logger, say):
+def link_to_app_home(ack, body, logger, respond):
     ack()
     logger.info(body)
-    say("nice command buddy")
+    respond(
+        blocks = [
+            {
+                "type": "actions",
+                "elements": [
+                    {
+                        "type": "button",
+                        "text": {
+                            "type": "plain_text",
+                            "text": "Open App Home"
+                        },
+                        "style": "primary",
+                        "url": "slack://app?team=T0266FRGM&id=A0CBY31F3A9&tab=home"
+                    }
+                ]
+            }
+        ]    
+)
 
 @app.event("app_home_opened")
 def update_home_tab(client, event, logger):
@@ -218,8 +240,16 @@ def update_home_tab(client, event, logger):
     except Exception as e:
         logger.error(f"Error publishing home tab: {e}")
 
+@app.event("message")
+def handle_message_events(body, logger):
+    logger.info(body)
+
+
+
 if __name__ == "__main__":
     SocketModeHandler(app, os.getenv("SLACK_APP_TOKEN")).start()
+
+
 
 
 

@@ -23,11 +23,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/cocoa",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798624800000/hkzKlXXHlARTRkON156gow/cVNuihn7208DqdgAnkub0cE9sy_rSxB43LDuyaEX6JpmsxkXMJG151yVHiD7kE5jE0ICPF7koLB4K0BXASma4HUI_S9gmBnMzurI1kxqiHHEUSFvH9JY2x_Xf3rTDKWv6p8ZeWx-6jUnmPQFlZmfrw/93o1cll0uc7Us07CkPVC7wY7dHykYuWnQ_UzpzDL4a4",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/C2Fe0DXhhKAOk-o2gLr09Q/sm5SRzjgMmZxyoxxpZpP71mrvczqprCHnDWFzb8QPOBM8vZxO-6nOJx9q21-jLCjJqhTh5d3t-x5XOaTuhKR5YwaOIPa2F4KAfONXMgHbel-Ft2oRv4iCk3_gMRjJb7bOyyUM7tfRthiXrF5Ga2MIA/UaUVv5lhPCrONE8qv7nHp_ryxJ8Ab9eeVz_0IWGy6W4",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798624800000/FctCnckMq21Y_1HyPVhosw/bVr5Bz6wC5dZAGBKggLGUqTCKfdV717H3RNrctXOlBZpp2k2RAYEvPpp8fc26oI_HyaOvAawcWwdgomJPXO_a-pgdpXfZyWGOvBX6GVVF-tF9GYzldvYloPo46LJFX5HRWxuoiqF05ZI-xu1X2M8uw/rR8SMm5V0adnhzfx1PAsc9VYQKBsTwvn-cZKr3X53qs"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/e-BTgX6YIN8k17CcM-_s7g/NHq-15g7hrIcEAF2cZN4LRbpGOYpm_yrVTHFiOj3STOBI3nRUrvUktg9aHqNVgac8YOHRAjLZSUU-38JmAnCWghGW_89ckenAAgnRT3FjpvQ60l7RN_aE6GvabMvovNbvxZATSu3Pb-iyiAAx_sX2A/P5gNiF7CI_oeFbCt6lLQYc3Q83AmL34Ona15un9QHEw"
                   },
                   "theme": {
                         "text": "#5a3c31",
@@ -84,11 +84,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/waypoint",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798624800000/3FSgXD6ML-1tpUtcvgCEeA/mbz0pne13qgjIaKg9chOVG_tVVz9qxsc73eJlDII6_xT-kjP9eJc0uwo-p2DvId56q86Gp-24QaWAjN-HK7R37jokLbA7GqPdwQaE0ANsjdaA97-UpBRwsHH2C2nBERxcGPABHFcNfg8VLvUrluKSw/cjamRq43eJcIu_RqG7_hItthtueIp4uZ6C8tyTxp_DQ",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/2BXSYsOuRSm1w0NH1TbzEA/WAa6N0wbvsNh-dDVMJzsnzRb47P-HHNSZD1rMf1JVMkYeiLi90VvtIVwmwkkowQTradC1LrRldUVLAU54MzKABiSxsaG7-no3_K7NgDwOLGr0YkYG6Bclk1ZnFR0HnWvLQa71RIpFhV4HDwuMMhI-w/DpLjpObJ6ypNqkPiabYTzikYubHj3WV08LFooIUm-S0",
                   "background": {
                         "type": "image",
                         "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798624800000/TTmjHTwPCoO2kynbYhQqIA/1jJv0oZrQyXMq4s4ijzrt7OiSIPRQyuZZ0t0WPsRvQa3B_FTJ-SRO512n_rEkPQfDsXwUJtTolM3DLR9Ej7Q_wUOJ4mO8WqRraN57xj3C7-l2Rapmclh0KO3DXabCkbM_mdAPDYEq4sGoSQYyDbUgQ/vMJvZmqF5YRT616ubyKum6wmx6TPKk7VujO2ZoVBV6U"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/FdbvbwiPFvRsvh4NgeC3bQ/0MZJETYFoYClUJxDk3AVZRgIzqmdr1SV-8rDbwY8APPYLGQeWRHE7ledhJ-qq_oF7IlEJ4sHRnH-krqDX4Uxgc9arZk4VGX-dgKWPlcKMuCc1DxlcH1Rz3qvuTD14d5TirCafDUNjFIHktJqIqS9Qw/WbrPvFJnO5vm9T4Df_o4BSeTuNpEK4WTmEn69PGWLAE"
                   },
                   "theme": {
                         "text": "#f2e5b7",
@@ -128,6 +128,6 @@
       ],
       "meta": {
             "count": 4,
-            "generatedAt": "2026-12-30T07:33:02.115Z"
+            "generatedAt": "2026-12-30T09:41:22.657Z"
       }
 }
