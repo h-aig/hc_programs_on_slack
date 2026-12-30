@@ -149,7 +149,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 2 days (2026-12-31)",
+                "text": "Ends in a day (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -290,7 +290,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 2 days (2026-12-31)",
+                "text": "Ends in a day (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -337,7 +337,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 12 days (2027-01-10)",
+                "text": "Ends in 11 days (2027-01-10)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -611,53 +611,6 @@
                 },
 {
                 "type": "card",
-                "block_id": "torque",
-                "title": {
-                "type": "mrkdwn",
-                "text": "torque",
-                "verbatim": false
-                },
-                "subtitle": {
-                "type": "mrkdwn",
-                "text": "Ends in a day (2026-12-30)",
-                "verbatim": false
-                },
-                "hero_image": {
-                "type": "image",
-                "image_url": "https://xps.tail8d9759.ts.net/torque/torque_tile.webp",
-                "alt_text": "torque logo"
-                },
-                "body": {
-                "type": "mrkdwn",
-                "text": "Make a project with motors, get it funded! Earn prizes in the shop like pinecils, hotplates, and more.",
-                "verbatim": false
-                },
-                "actions": [
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-                "text": "Go To Channel",
-                "emoji": false
-                },
-                "action_id": "ID",
-                "url": "https://hackclub.slack.com/channels/torque"
-                },
-                {
-                "type": "button",
-                "text": {
-                "type": "plain_text",
-               "text": "Start Now",
-                "emoji": false
-                },
-                "style": "primary",
-                "action_id": "23",
-                "url": "https://torque.hackclub.com"
-                }
-                ]
-                },
-{
-                "type": "card",
                 "block_id": "embassy",
                 "title": {
                 "type": "mrkdwn",
@@ -666,7 +619,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 9 days (2027-01-07)",
+                "text": "Ends in 8 days (2027-01-07)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -698,7 +651,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "24",
+                "action_id": "23",
                 "url": "https://embassy.hackclub.com"
                 }
                 ]
@@ -713,7 +666,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 3 days (2027-01-01)",
+                "text": "Ends in 2 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -745,7 +698,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "25",
+                "action_id": "24",
                 "url": "https://mipmap.hackclub.com"
                 }
                 ]
@@ -792,7 +745,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "26",
+                "action_id": "25",
                 "url": "https://taiyaki.hackclub.com"
                 }
                 ]
@@ -807,7 +760,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 2 days (2026-12-31)",
+                "text": "Ends in a day (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -839,7 +792,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "27",
+                "action_id": "26",
                 "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
                 }
                 ]
@@ -886,7 +839,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "28",
+                "action_id": "27",
                 "url": "https://storyboard.hackclub.com"
                 }
                 ]
@@ -901,7 +854,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 12 days (2027-01-10)",
+                "text": "Ends in 11 days (2027-01-10)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -933,7 +886,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "29",
+                "action_id": "28",
                 "url": "https://terra.hackclub.com"
                 }
                 ]
@@ -948,7 +901,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 3 days (2027-01-01)",
+                "text": "Ends in 2 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -980,7 +933,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "30",
+                "action_id": "29",
                 "url": "https://expedition.hackclub.com"
                 }
                 ]
@@ -995,7 +948,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 3 days (2027-01-01)",
+                "text": "Ends in 2 days (2027-01-01)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1027,7 +980,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "34",
+                "action_id": "33",
                 "url": "https://forge.hackclub.com"
                 }
                 ]
@@ -1074,7 +1027,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "35",
+                "action_id": "34",
                 "url": "https://coral.hackclub.com?ref=programs"
                 }
                 ]
@@ -1121,7 +1074,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "37",
+                "action_id": "36",
                 "url": "https://phantom.hackclub.com"
                 }
                 ]
@@ -1168,7 +1121,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "39",
+                "action_id": "38",
                 "url": "https://jamegam.hackclub.com"
                 }
                 ]
@@ -1215,7 +1168,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "40",
+                "action_id": "39",
                 "url": "https://flavorless.hackclub.com"
                 }
                 ]
@@ -1230,7 +1183,7 @@
                 },
                 "subtitle": {
                 "type": "mrkdwn",
-                "text": "Ends in 2 days (2026-12-31)",
+                "text": "Ends in a day (2026-12-31)",
                 "verbatim": false
                 },
                 "hero_image": {
@@ -1262,7 +1215,7 @@
                 "emoji": false
                 },
                 "style": "primary",
-                "action_id": "45",
+                "action_id": "44",
                 "url": "https://hackcraft.hackclub.com"
                 }
                 ]

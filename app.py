@@ -202,6 +202,12 @@ subprocess.Popen(["tailscale", "funnel", f"{os.getenv("ONGOING_IMAGES_ROOT")}"])
 # initializes your app with your bot token and socket mode handler
 app = App(token=os.getenv("SLACK_BOT_TOKEN"))
 
+@app.command("/programs")
+def handle_some_command(ack, body, logger, say):
+    ack()
+    logger.info(body)
+    say("nice command buddy")
+
 @app.event("app_home_opened")
 def update_home_tab(client, event, logger):
     try:
@@ -214,6 +220,7 @@ def update_home_tab(client, event, logger):
 
 if __name__ == "__main__":
     SocketModeHandler(app, os.getenv("SLACK_APP_TOKEN")).start()
+
 
 
 # the below example material is commented out for informative purposes
