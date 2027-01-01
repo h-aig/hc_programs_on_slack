@@ -23,11 +23,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/cocoa",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/C2Fe0DXhhKAOk-o2gLr09Q/sm5SRzjgMmZxyoxxpZpP71mrvczqprCHnDWFzb8QPOBM8vZxO-6nOJx9q21-jLCjJqhTh5d3t-x5XOaTuhKR5YwaOIPa2F4KAfONXMgHbel-Ft2oRv4iCk3_gMRjJb7bOyyUM7tfRthiXrF5Ga2MIA/UaUVv5lhPCrONE8qv7nHp_ryxJ8Ab9eeVz_0IWGy6W4",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798797600000/QvLd8fRNmRC4ZdkYfra8gg/C95m6lk118yYZxImpvL48xEGToLSUVTvKbHUXW03K9iEsVuxrP062JZMVZ2p6g1YSL06_8LHTJYgnx-hlhFVEodeQhQiH--QvzOZZLJBoT3bdO4HQ_Ary2nn4OKrkg8uBo4JC2-sJ0mr-mf6iW9smg/xLYG2l74LKGmZnGv3vxnXG972P2IzyhBaMs_dejGIxY",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/e-BTgX6YIN8k17CcM-_s7g/NHq-15g7hrIcEAF2cZN4LRbpGOYpm_yrVTHFiOj3STOBI3nRUrvUktg9aHqNVgac8YOHRAjLZSUU-38JmAnCWghGW_89ckenAAgnRT3FjpvQ60l7RN_aE6GvabMvovNbvxZATSu3Pb-iyiAAx_sX2A/P5gNiF7CI_oeFbCt6lLQYc3Q83AmL34Ona15un9QHEw"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798797600000/fpG86o6xb3m7BJMTkyBUNg/XGn6lNVJXblb9auI9RBT4d1A_rhLLu8WzRzEZA6DoNks1a6Pac35nshfUjmgn_dQSrEP-bitDwm5lUSjCcmkB2XmTYhdzPaFc9ggSc_skO06eWZsdJmCLBZv4cDouQFIA7dEjnGkmmuKrj-nwGagrw/aDZT8EWkMIy1G5sBWWxXsUEj2IJxYHbXe-PA3bGnCWU"
                   },
                   "theme": {
                         "text": "#5a3c31",
@@ -42,92 +42,10 @@
                               "borderColor": "#ad6d80"
                         }
                   }
-            },
-            {
-                  "id": "recwCVkYneF7oU9Ae",
-                  "slug": "wonders",
-                  "name": "Wonders",
-                  "description": null,
-                  "url": "https://wonders.hackclub.com",
-                  "status": "upcoming",
-                  "startDate": "2027-01-01",
-                  "endDate": "2027-03-01",
-                  "announcedAt": "2026-10-22T00:21:40.000Z",
-                  "format": null,
-                  "inPerson": null,
-                  "projectTypes": [],
-                  "slackChannel": null,
-                  "slackUrl": null,
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": null,
-                  "background": null,
-                  "theme": null
-            },
-            {
-                  "id": "recRHaIUOkJ5fOg6T",
-                  "slug": "waypoint",
-                  "name": "Waypoint",
-                  "description": "Design a robot and get the parts to build it!",
-                  "url": "https://waypoint.hackclub.com/",
-                  "status": "upcoming",
-                  "startDate": "2027-01-01",
-                  "endDate": "2027-04-01",
-                  "announcedAt": "2026-12-17T22:36:56.000Z",
-                  "format": null,
-                  "inPerson": null,
-                  "projectTypes": [
-                        "Electronics",
-                        "CAD"
-                  ],
-                  "slackChannel": "waypoint",
-                  "slackUrl": "https://hackclub.slack.com/channels/waypoint",
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/2BXSYsOuRSm1w0NH1TbzEA/WAa6N0wbvsNh-dDVMJzsnzRb47P-HHNSZD1rMf1JVMkYeiLi90VvtIVwmwkkowQTradC1LrRldUVLAU54MzKABiSxsaG7-no3_K7NgDwOLGr0YkYG6Bclk1ZnFR0HnWvLQa71RIpFhV4HDwuMMhI-w/DpLjpObJ6ypNqkPiabYTzikYubHj3WV08LFooIUm-S0",
-                  "background": {
-                        "type": "image",
-                        "color": "var(--surface)",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798632000000/FdbvbwiPFvRsvh4NgeC3bQ/0MZJETYFoYClUJxDk3AVZRgIzqmdr1SV-8rDbwY8APPYLGQeWRHE7ledhJ-qq_oF7IlEJ4sHRnH-krqDX4Uxgc9arZk4VGX-dgKWPlcKMuCc1DxlcH1Rz3qvuTD14d5TirCafDUNjFIHktJqIqS9Qw/WbrPvFJnO5vm9T4Df_o4BSeTuNpEK4WTmEn69PGWLAE"
-                  },
-                  "theme": {
-                        "text": "#f2e5b7",
-                        "textShadow": true,
-                        "accent": "#c81b23",
-                        "logoSize": 120,
-                        "button": {
-                              "color": "#f2e5b7",
-                              "textColor": "#000000",
-                              "borderRadius": 20,
-                              "borderWidth": 0,
-                              "borderColor": "#17171d"
-                        }
-                  }
-            },
-            {
-                  "id": "rec0y0Omhauxkex9Z",
-                  "slug": "prize-pool",
-                  "name": "Prize Pool",
-                  "description": null,
-                  "url": "https://prizepool.hackclub.com",
-                  "status": "upcoming",
-                  "startDate": "2027-01-01",
-                  "endDate": "2027-03-31",
-                  "announcedAt": "2026-12-23T07:39:08.000Z",
-                  "format": null,
-                  "inPerson": null,
-                  "projectTypes": [],
-                  "slackChannel": null,
-                  "slackUrl": null,
-                  "requirements": null,
-                  "pinned": false,
-                  "logoUrl": null,
-                  "background": null,
-                  "theme": null
             }
       ],
       "meta": {
-            "count": 4,
-            "generatedAt": "2026-12-30T09:41:22.657Z"
+            "count": 1,
+            "generatedAt": "2027-01-01T06:44:48.763Z"
       }
 }

@@ -285,20 +285,23 @@ def link_to_app_home(ack, body, logger, respond):
     respond(
         blocks=[
             {
-                "type": "mrkdwn",
-                "text": "Click here to open the App Home and see all the currently running programs :)"
+                "type": "section",
+                "text": {
+                    "type": "plain_text",
+                    "text": "hi! click below to check out all the currently running programs :)",
+                },
             },
             {
                 "type": "actions",
                 "elements": [
                     {
                         "type": "button",
-                        "text": {"type": "plain_text", "text": "Open App Home"},
+                        "text": {"type": "plain_text", "text": "Open Programs Page"},
                         "style": "primary",
                         "url": "slack://app?team=T0266FRGM&id=A0CBY31F3A9&tab=home",
                     }
                 ],
-            }
+            },
         ]
     )
 
