@@ -1,14 +1,13 @@
-from ast import IsNot
 import json
 import logging
 import os
 import re
 import shutil
 import subprocess
-from types import NoneType
 import urllib.request
 from datetime import date
 from pathlib import Path
+from types import NoneType
 
 import requests
 from dotenv import load_dotenv
@@ -235,7 +234,9 @@ for numbers in range(
                         else:
                             l = l.replace(
                                 "DESCRIPTION",
-                                "This description was too long! :(".replace("\n", "\\n"),
+                                "This description was too long! :(".replace(
+                                    "\n", "\\n"
+                                ),
                             )
                     l = l.replace("SLACK_URL", event_object["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
@@ -244,7 +245,7 @@ for numbers in range(
                     finished = l + ",\n"
                     f.write(finished)
                 except Exception:
-                    logging.exception("Exception occured") #noqa
+                    logging.exception("Exception occured")  # noqa
 
                 event_storage.close()  # close the file
 
@@ -312,7 +313,7 @@ def link_to_app_home(ack, body, logger, respond):
 def update_home_tab(client, event, logger):
     try:
         client.views_publish(user_id=event["user"], view=view)
-    except Exception as e: # noqa BLE0001
+    except Exception as e:  # noqa BLE0001
         logger.error(f"Error publishing home tab: {e}")
 
 
