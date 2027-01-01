@@ -1,9 +1,11 @@
+from ast import IsNot
 import json
 import logging
 import os
 import re
 import shutil
 import subprocess
+from types import NoneType
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -224,16 +226,17 @@ for numbers in range(
                         "IMAGE_URL",
                         f"{os.getenv('IMAGES_FOLDER_ROOT')}{event_object['slug']}/{event_object['slug']}_tile.webp",
                     )  # TODO currently only exposes ongoing as base url: group all event types into one folder before splitting into ongoing etc
-                    if len(event_object["description"]) < 201:
-                        l = l.replace(
-                            "DESCRIPTION",
-                            event_object["description"].replace("\n", "\\n"),
-                        )
-                    else:
-                        l = l.replace(
-                            "DESCRIPTION",
-                            "This description was too long! :(".replace("\n", "\\n"),
-                        )
+                    if event_object["description"] != NoneType:
+                        if len(event_object["description"]) < 201:
+                            l = l.replace(
+                                "DESCRIPTION",
+                                event_object["description"].replace("\n", "\\n"),
+                            )
+                        else:
+                            l = l.replace(
+                                "DESCRIPTION",
+                                "This description was too long! :(".replace("\n", "\\n"),
+                            )
                     l = l.replace("SLACK_URL", event_object["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
                     l = l.replace("WEBSITE_URL", event_object["url"])
@@ -242,7 +245,9 @@ for numbers in range(
                     f.write(finished)
                 except Exception:
                     logging.exception("Exception occured") #noqa
-                event_storage.close()
+
+                event_storage.close()  # close the file
+
 to_delete = current_ongoing_folders - updated_ongoing_folders
 for slug in to_delete:
     shutil.rmtree(ongoing_dir / slug)
@@ -307,7 +312,7 @@ def link_to_app_home(ack, body, logger, respond):
 def update_home_tab(client, event, logger):
     try:
         client.views_publish(user_id=event["user"], view=view)
-    except Exception as e: # noqa BLE001
+    except Exception as e: # noqa BLE0001
         logger.error(f"Error publishing home tab: {e}")
 
 
