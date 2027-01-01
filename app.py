@@ -285,6 +285,10 @@ def link_to_app_home(ack, body, logger, respond):
     respond(
         blocks=[
             {
+                "type": "mrkdwn",
+                "text": "Click here to open the App Home and see all the currently running programs :)"
+            },
+            {
                 "type": "actions",
                 "elements": [
                     {
