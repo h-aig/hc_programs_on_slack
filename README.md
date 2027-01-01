@@ -12,7 +12,7 @@ Navigate to the Slack if you're eligible and search "HC Programs". It may have (
 - List of ongoing events
 - Navigation buttons to go to the website or the slack channel
 - Image tile for each event composed using [pilllow](https://pypi.org/project/pillow/)
-### Slash Commands:
+##### Slash Commands:
 - /programs -- presents you with a button to take you to the Programs Page
 
 ## Dev
