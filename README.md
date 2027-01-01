@@ -24,3 +24,6 @@ the rest is a mystery until i finish this
 - I use [tailscale funnel](https://tailscale.com/docs/features/tailscale-funnel) to expose the images to the web so Slack can grab them instead of hosting them somewhere because it's easier, it's faster for iteration and I'm lazy
 - Currently running on [nest!](nest.hackclub.com). It uses about 30mb RAM. I checked once.
 - These are the only interesting decisions I have made so far
+
+## AI Usage
+- Very minimal. Mostly used to debug, and even then that's primarily been debugging outside of the editor (trying to get this to run on the VPS)
