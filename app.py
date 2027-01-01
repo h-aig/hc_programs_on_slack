@@ -234,9 +234,9 @@ for numbers in range(
                         else:
                             l = l.replace(
                                 "DESCRIPTION",
-                                "This description was too long! :(".replace(
+                                event_object["description"].replace(
                                     "\n", "\\n"
-                                ),
+                                )[:197]+"...",
                             )
                     l = l.replace("SLACK_URL", event_object["slackUrl"])
                     l = l.replace("SECONDID", str(idcounter))
