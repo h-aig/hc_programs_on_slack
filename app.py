@@ -1,4 +1,5 @@
 import json
+import logging
 import os
 import re
 import shutil
@@ -6,10 +7,9 @@ import subprocess
 import urllib.request
 from datetime import date
 from pathlib import Path
-from urllib.request import urlopen
 
 import requests
-from dotenv import dotenv_values, load_dotenv
+from dotenv import load_dotenv
 from humanize import naturaldelta
 from PIL import Image, ImageOps, UnidentifiedImageError
 from slack_bolt import App
@@ -60,12 +60,12 @@ for numbers in range(
     r = requests.get(
         "https://hackclub.com/api/v1/events", params=payload
     )  # get list of all hack club events
-    event_storage = open(
+    with open(
         f"events_{stati[numbers]}.json", "w"
-    )  # object to be dumped into events.json
-    json.dump(
-        r.json(), event_storage, indent=6
-    )  # dump r.json into event_storage (representing the json file)
+    ) as event_storage:  # object to be dumped into events.json
+        json.dump(
+            r.json(), event_storage, indent=6
+        )  # dump r.json into event_storage (representing the json file)
 
     data = json.loads(r.text)  # convert json data to python object
 
@@ -99,7 +99,7 @@ for numbers in range(
                         f"{directory}", f"{event_object['slug']}_background.webp"
                     )
                     target_path = os.path.relpath(
-                        f"background_fallback.webp", start=f"{directory}"
+                        "background_fallback.webp", start=f"{directory}"
                     )
                     try:
                         os.symlink(target_path, link_path)
@@ -241,17 +241,14 @@ for numbers in range(
                     finished = l + ",\n"
                     f.write(finished)
                 except Exception:
-                    pass
-
+                    logging.exception("Exception occured") #noqa
+                event_storage.close()
 to_delete = current_ongoing_folders - updated_ongoing_folders
 for slug in to_delete:
     shutil.rmtree(ongoing_dir / slug)
     print(
         f"deleted {slug}! it was not present in the latest (ongoing only for now!) event update."
     )
-
-event_storage.close()  # close the file
-
 
 with open("blocks.json", "a") as f:
     f.write("]")
@@ -310,7 +307,7 @@ def link_to_app_home(ack, body, logger, respond):
 def update_home_tab(client, event, logger):
     try:
         client.views_publish(user_id=event["user"], view=view)
-    except Exception as e:
+    except Exception as e: # noqa BLE001
         logger.error(f"Error publishing home tab: {e}")
 
 
