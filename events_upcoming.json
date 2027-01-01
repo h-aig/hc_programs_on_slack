@@ -23,11 +23,11 @@
                   "slackUrl": "https://hackclub.slack.com/channels/cocoa",
                   "requirements": null,
                   "pinned": false,
-                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798797600000/QvLd8fRNmRC4ZdkYfra8gg/C95m6lk118yYZxImpvL48xEGToLSUVTvKbHUXW03K9iEsVuxrP062JZMVZ2p6g1YSL06_8LHTJYgnx-hlhFVEodeQhQiH--QvzOZZLJBoT3bdO4HQ_Ary2nn4OKrkg8uBo4JC2-sJ0mr-mf6iW9smg/xLYG2l74LKGmZnGv3vxnXG972P2IzyhBaMs_dejGIxY",
+                  "logoUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798804800000/quOxPhdy-KqJN6t2bWjBew/hOe5Y1JV9ZKU0P4tK_i1NrfwM_YL84BHwGIkztGzOui6XwlPbllttDBzuJPPD70RR7P9R_m2KBTmu1Skm0yPYwNLSzO8EHPetrsjgkshJoq6RPz6biq-KWthZNRE_r-pg59X1DephVXDGzDHCi43pw/ohSb6TymgxawHyoGsk5lU56K9P2UpnvnSIfqI0XASAA",
                   "background": {
                         "type": "image",
                         "color": "#ffffff",
-                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798797600000/fpG86o6xb3m7BJMTkyBUNg/XGn6lNVJXblb9auI9RBT4d1A_rhLLu8WzRzEZA6DoNks1a6Pac35nshfUjmgn_dQSrEP-bitDwm5lUSjCcmkB2XmTYhdzPaFc9ggSc_skO06eWZsdJmCLBZv4cDouQFIA7dEjnGkmmuKrj-nwGagrw/aDZT8EWkMIy1G5sBWWxXsUEj2IJxYHbXe-PA3bGnCWU"
+                        "imageUrl": "https://v5.airtableusercontent.com/v3/u/60/60/1798804800000/zOrDMU9nGhBZIrYxsWEvIw/Act2sASvkQ6-RFnmsrhLcbs-VVMCihH0tPU8kXTfqgjCaQadUFlK10Ez5BCnrH64yzHapSOIFL_4OfQOwBdrZKmXHrdvVAkrvLj1ztcZHuVyFFLuEVoNS-SBKH_7o-ucUQFoF61AyHa9MefXonXV0A/jqHfBj_XE1Ilwf_k2JHXig-iMh8wZ10ROeX56UCLqck"
                   },
                   "theme": {
                         "text": "#5a3c31",
@@ -46,6 +46,6 @@
       ],
       "meta": {
             "count": 1,
-            "generatedAt": "2027-01-01T07:48:10.199Z"
+            "generatedAt": "2027-01-01T08:14:38.770Z"
       }
 }
